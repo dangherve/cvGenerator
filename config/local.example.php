@@ -13,8 +13,12 @@ return [
     // 'xelatex_bin' => '/usr/bin/xelatex',
     'ai' => [
         'ollama' => ['url' => 'http://127.0.0.1:11434', 'model' => 'llama3.1'],
-        'openai' => ['model' => 'gpt-4.1-mini'],
-        // Configure OPENAI_API_KEY as a server environment variable.
-        // Never expose the key to public JavaScript or commit it.
+        'gemini' => ['model' => 'gemini-2.5-flash'],
+        'groq' => ['model' => 'llama-3.3-70b-versatile'],
+        'mistral' => ['model' => 'mistral-small-latest'],
+        'openrouter' => ['model' => 'openrouter/auto'],
+        // Server-only environment variables:
+        // GEMINI_API_KEY, GROQ_API_KEY, MISTRAL_API_KEY, OPENROUTER_API_KEY.
+        // Never expose API keys to JavaScript or commit credentials.
     ],
 ];
