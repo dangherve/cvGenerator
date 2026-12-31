@@ -1,0 +1,46 @@
+<?php
+declare(strict_types=1);
+define('CV_INTERNAL_ENTRY', true);
+require __DIR__.'/_bootstrap.php';
+$csrf = (string)($_SESSION['csrf'] ?? '');
+$webDir = str_replace('\\', '/', dirname((string)($_SERVER['SCRIPT_NAME'] ?? '/index.php')));
+$baseUrl = ($webDir === '/' || $webDir === '.') ? '/' : rtrim($webDir, '/').'/';
+?><!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CV Builder — Générateur PHP & LaTeX</title>
+  <link rel="stylesheet" href="<?=htmlspecialchars($baseUrl, ENT_QUOTES)?>style.css">
+</head>
+<body>
+<header class="app-header">
+ <div class="brand"><span class="logo">CV</span><div><strong>CV Builder</strong><small>PHP + LaTeX · Web / CLI</small></div></div>
+ <div class="header-actions"><button type="button" id="save" class="secondary">Sauvegarder une variante</button><button type="button" id="pdf" class="primary">↓ Générer le PDF</button><button type="button" id="tex" class="secondary">LaTeX</button><button type="button" id="json" class="secondary">JSON</button></div>
+</header>
+<main class="layout">
+ <div class="editor">
+  <div class="heading"><div><h1>Générer le CV</h1><p>Les sections et expériences sont définies par le profil sélectionné.</p></div></div>
+  <section class="panel">
+   <h2>Configuration</h2>
+   <div class="form-grid">
+    <label>Profil <select id="profile"></select></label>
+    <label>Variante enregistrée <select id="variants"><option value="">— Aucune —</option></select></label>
+    <label>Langue <select id="lang"><option value="fr">Français</option><option value="en">English</option></select></label>
+    <label>Pays / papier <select id="region"><option value="qc">Québec (Letter)</option><option value="ca">Canada (Letter)</option><option value="fr">France (A4)</option><option value="au">Australie (A4)</option><option value="uk">Royaume-Uni (A4)</option></select></label>
+    <label>Modèle <select id="template"><option value="original">Original (LaTeX fourni)</option><option value="compact">Compact (marges modifiées)</option></select></label>
+    <label>Titre du poste <input id="title" type="text" placeholder="Facultatif pour le CV standard"></label>
+   </div>
+  </section>
+  <section class="panel">
+   <div class="section-heading"><h2>Profil professionnel</h2><small>Une phrase par ligne ; vide = aucun résumé</small></div>
+   <textarea id="summary" rows="5" placeholder="Résumé professionnel..."></textarea>
+  </section>
+
+ </div>
+</main>
+<div id="toast" role="status" aria-live="polite"></div>
+<script>window.CV_CSRF = <?php echo json_encode($csrf,JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_QUOT|JSON_HEX_APOS); ?>;
+window.CV_API_URL = <?php echo json_encode($baseUrl.'api.php',JSON_HEX_TAG|JSON_HEX_AMP|JSON_HEX_QUOT|JSON_HEX_APOS); ?>;</script>
+<script src="<?=htmlspecialchars($baseUrl, ENT_QUOTES)?>app.js" defer></script>
+</body></html>

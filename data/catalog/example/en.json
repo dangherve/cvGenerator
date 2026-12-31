@@ -1,0 +1,34 @@
+{
+  "demo_project": {
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Example without personal data",
+    "bullets": [
+      "PHP & C++"
+    ],
+    "details": "",
+    "id": "demo_project",
+    "title": "Fictional project"
+  },
+  "demo_skills": {
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "PHP, Linux, Git",
+    "id": "demo_skills",
+    "title": "Fictional skills"
+  },
+  "demo_education": {
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Demonstration",
+    "bullets": [],
+    "details": "",
+    "id": "demo_education",
+    "title": "Fictional education"
+  }
+}

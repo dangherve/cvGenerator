@@ -1,0 +1,12 @@
+/config/local.php
+/public/site-config.php
+/var/variants/*.json
+/var/generated/*
+!/var/variants/.gitkeep
+!/var/generated/.gitkeep
+/data/catalog/*.json
+/config/profiles/*.json
+/legacy/config_cv2.php
+/legacy/cv_fr4.php
+/legacy/cv_en4.php
+*.pdf

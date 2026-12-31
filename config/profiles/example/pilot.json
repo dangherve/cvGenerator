@@ -1,0 +1,71 @@
+{
+  "id": "pilot",
+  "label": {
+    "fr": "Pilote",
+    "en": "Pilot"
+  },
+  "languages": {
+    "fr": {
+      "title": "Pilote",
+      "summaryTitle": "Profil",
+      "summary": [],
+      "sections": [
+        {
+          "id": "projects",
+          "title": "Projet fictif",
+          "type": "work",
+          "items": [
+            "demo_project"
+          ]
+        },
+        {
+          "id": "skills",
+          "title": "Compétences fictives",
+          "type": "skills",
+          "items": [
+            "demo_skills"
+          ]
+        },
+        {
+          "id": "education",
+          "title": "Formation fictive",
+          "type": "work",
+          "items": [
+            "demo_education"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Pilot",
+      "summaryTitle": "Profile",
+      "summary": [],
+      "sections": [
+        {
+          "id": "projects",
+          "title": "Fictional project",
+          "type": "work",
+          "items": [
+            "demo_project"
+          ]
+        },
+        {
+          "id": "skills",
+          "title": "Fictional skills",
+          "type": "skills",
+          "items": [
+            "demo_skills"
+          ]
+        },
+        {
+          "id": "education",
+          "title": "Fictional education",
+          "type": "work",
+          "items": [
+            "demo_education"
+          ]
+        }
+      ]
+    }
+  }
+}
