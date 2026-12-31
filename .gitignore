@@ -10,3 +10,5 @@
 /legacy/cv_fr4.php
 /legacy/cv_en4.php
 *.pdf
+
+/var/applications/
