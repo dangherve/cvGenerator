@@ -47,7 +47,6 @@ function showVariants() {
 function syncControls() {
   for(const key of ['profile','lang','region','template']) $(key).value=state[key];
   $('title').value=state.custom.title??'';
-  $('summary').value=(state.custom.summary??[]).join('\n');
 }
 function prepareState() {
   return {profile:state.profile,lang:state.lang,region:state.region,template:state.template,
@@ -110,7 +109,6 @@ function attach() {
     toast('CV adapté appliqué. Tu peux générer le PDF ou sauvegarder une variante.');
   });
   $('title').addEventListener('input',()=>{state.custom.title=$('title').value;clearAi();});
-  $('summary').addEventListener('input',()=>{state.custom.summary=$('summary').value.split('\n');clearAi();});
   for(const key of ['region','template']) $(key).addEventListener('change',()=>state[key]=$(key).value);
   for(const key of ['profile','lang']) $(key).addEventListener('change',async()=>{
     try {await reloadBase($('profile').value,$('lang').value);$('variants').value='';}
