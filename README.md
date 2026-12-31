@@ -207,3 +207,42 @@ Les catalogues et profils d'origine ne sont jamais réécrits.
   l'exactitude des reformulations**. Relire chaque proposition avant acceptation.
 - Tests : `php tests/smoke.php` et `php tests/ai_tailor_test.php`.
   Les appels réels aux cinq fournisseurs nécessitent un serveur et des clés configurés.
+
+## Historique privé des candidatures (première étape)
+
+La génération standard reste publique. L'historique personnel demande une connexion
+avec un mot de passe défini **sur le serveur**, dans `config/local.php` (jamais dans Git).
+Copier les paramètres `applications` de `config/local.example.php` dans le fichier
+privé existant sans écraser les autres paramètres. Créer un hachage avec :
+
+```bash
+php -r 'echo password_hash("CHANGE_ME", PASSWORD_DEFAULT), PHP_EOL;'
+```
+
+Renseigner ce résultat dans `applications.auth.password_hash`. L'authentification
+de cette première version correspond à **un seul compte personnel**. Utiliser HTTPS.
+L'application conserve les JSON de révision et PDF sous `var/applications/documents/`,
+hors du répertoire web, et ignore les fichiers privés dans Git. Prévoir des sauvegardes
+de **ce répertoire complet**, en plus des bases de données.
+
+Trois backends peuvent être activés indépendamment : `json`, `sqlite` et
+`mariadb`. `applications.primary` désigne le backend faisant autorité. Les autres
+reçoivent une copie après chaque écriture. Si une copie échoue, l'API indique
+`pendingCopies` ; **aucun rattrapage automatique n'est encore disponible**.
+Ne pas basculer le principal vers un backend secondaire avant une migration vérifiée.
+Le stockage MariaDB utilise PDO MySQL et suppose une base déjà créée avec les droits
+de création de table ; SQLite nécessite PDO SQLite. Les PDF restent des fichiers
+privés locaux, même avec MariaDB comme principal.
+
+Les candidatures sont enregistrées avec identifiant stable, révision, état du CV,
+offre, entreprise, poste et statut. Une modification avec une ancienne révision est
+refusée plutôt qu'écrasée. La suppression est logique (tombstone) et les anciennes
+révisions JSON/PDF restent dans les archives privées. Cette étape **ne fournit pas**
+encore de synchronisation hors ligne, de fusion de conflits, de reprise des copies,
+de migration automatique entre backends ou de restauration via l'interface.
+
+Test de stockage (PHP CLI et PDO SQLite nécessaires) :
+
+```bash
+php -d zend.assertions=1 -d assert.exception=1 tests/applications_test.php
+```
