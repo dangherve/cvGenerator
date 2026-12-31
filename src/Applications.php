@@ -45,7 +45,8 @@ final class Applications {
                 (string)($cfg['user']??''),(string)($cfg['password']??''),
                 [PDO::ATTR_ERRMODE=>PDO::ERRMODE_EXCEPTION,PDO::ATTR_EMULATE_PREPARES=>false]);
         }
-        $db->exec('CREATE TABLE IF NOT EXISTS cv_applications (id VARCHAR(40) PRIMARY KEY, owner VARCHAR(100) NOT NULL, payload TEXT NOT NULL, revision INTEGER NOT NULL)');
+        $payloadType=$backend==='mariadb' ? 'LONGTEXT' : 'TEXT';
+        $db->exec('CREATE TABLE IF NOT EXISTS cv_applications (id VARCHAR(40) PRIMARY KEY, owner VARCHAR(100) NOT NULL, payload '.$payloadType.' NOT NULL, revision INTEGER NOT NULL)');
         return $db;
     }
     private function jsonPath(string $id): string {return $this->directory.'/json/'.$id.'.json';}
