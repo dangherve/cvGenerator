@@ -32,10 +32,6 @@ $baseUrl = ($webDir === '/' || $webDir === '.') ? '/' : rtrim($webDir, '/').'/';
     <label>Titre du poste <input id="title" type="text" placeholder="Facultatif pour le CV standard"></label>
    </div>
   </section>
-  <section class="panel">
-   <div class="section-heading"><h2>Profil professionnel</h2><small>Une phrase par ligne ; vide = aucun résumé</small></div>
-   <textarea id="summary" rows="5" placeholder="Résumé professionnel..."></textarea>
-  </section>
   <section class="panel" id="ai-panel">
    <div class="section-heading"><h2>Correspondance avec une offre d'emploi</h2><small>Réécriture du CV complet par IA</small></div>
    <p>Colle une offre d'emploi et choisis le moteur. Le CV source ne sera jamais modifié. Relis toutes les affirmations avant d'accepter.</p>
