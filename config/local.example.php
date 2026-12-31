@@ -10,6 +10,20 @@ return [
         'website' => 'example.invalid',
         'phone' => ['qc' => '+1 555 0100', 'ca' => '+1 555 0100', 'fr' => '+33 0 00 00 00 00', 'uk' => '+44 0000 000000', 'au' => '+61 0000 000000'],
     ],
+    // Generate a password hash: php -r 'echo password_hash("YOUR_PASSWORD", PASSWORD_DEFAULT), PHP_EOL;'
+    'applications' => [
+        'auth' => ['password_hash' => ''],
+        'primary' => 'json', // json, sqlite, or mariadb
+        'backends' => [
+            'json' => ['enabled' => true],
+            'sqlite' => ['enabled' => false],
+            'mariadb' => [
+                'enabled' => false,
+                'host' => '127.0.0.1', 'port' => 3306,
+                'database' => 'cv_generator', 'user' => '', 'password' => '',
+            ],
+        ],
+    ],
     // 'xelatex_bin' => '/usr/bin/xelatex',
     'ai' => [
         'ollama' => ['url' => 'http://127.0.0.1:11434', 'model' => 'llama3.1'],
