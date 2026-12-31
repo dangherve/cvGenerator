@@ -32,6 +32,31 @@ $baseUrl = ($webDir === '/' || $webDir === '.') ? '/' : rtrim($webDir, '/').'/';
     <label>Titre du poste <input id="title" type="text" placeholder="Facultatif pour le CV standard"></label>
    </div>
   </section>
+  <section class="panel" id="applicationsPanel">
+   <h2>Mes candidatures</h2>
+   <p>Le générateur standard reste accessible sans connexion. L'historique est privé.</p>
+   <div id="applicationLogin">
+    <label>Mot de passe <input type="password" id="accountPassword" autocomplete="current-password"></label>
+    <button type="button" id="accountLogin" class="secondary">Se connecter</button>
+   </div>
+   <div id="applicationPrivate" hidden>
+    <button type="button" id="accountLogout" class="secondary">Se déconnecter</button>
+    <label>Historique <select id="applicationList"><option value="">— Nouvelle candidature —</option></select></label>
+    <div class="form-grid">
+     <label>Entreprise <input id="applicationCompany" maxlength="160"></label>
+     <label>Poste <input id="applicationPosition" maxlength="160"></label>
+     <label>Statut <select id="applicationStatus">
+      <option value="prepared">Préparée</option><option value="sent">Envoyée</option>
+      <option value="interview">Entretien</option><option value="rejected">Refusée</option>
+      <option value="accepted">Acceptée</option>
+     </select></label>
+    </div>
+    <label>Offre archivée <textarea id="applicationOffer" rows="5" maxlength="20000"></textarea></label>
+    <button type="button" id="applicationSave" class="primary">Enregistrer JSON + PDF</button>
+    <button type="button" id="applicationPdf" class="secondary">Télécharger le PDF archivé</button>
+    <button type="button" id="applicationDelete" class="secondary">Supprimer la candidature</button>
+   </div>
+  </section>
   <section class="panel" id="ai-panel">
    <div class="section-heading"><h2>Correspondance avec une offre d'emploi</h2><small>Réécriture du CV complet par IA</small></div>
    <p>Colle une offre d'emploi et choisis le moteur. Le CV source ne sera jamais modifié. Relis toutes les affirmations avant d'accepter.</p>
