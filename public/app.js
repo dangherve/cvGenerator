@@ -2,6 +2,8 @@
 let state=null;
 let variants={};
 let pendingAi=null;
+let currentApplication=null;
+let applicationItems=[];
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let toastTimer=null;
@@ -98,7 +100,103 @@ async function tailor() {
     toast('Proposition prête : vérifie-la avant de l’accepter.');
   } catch(e) {toast(e.message);} finally {button.disabled=false;}
 }
+
+async function refreshApplications() {
+  const data=await get('applications');
+  applicationItems=data.items;
+  fillSelect($('applicationList'),Object.fromEntries(data.items.map(item=>[item.id,item.company+' — '+item.position+' ('+item.status+')'])),'— Nouvelle candidature —');
+}
+function clearApplication() {
+  currentApplication=null;
+  $('applicationList').value='';
+  $('applicationCompany').value='';
+  $('applicationPosition').value='';
+  $('applicationStatus').value='prepared';
+  $('applicationOffer').value='';
+}
+async function showAccount() {
+  const info=await get('auth_status');
+  $('applicationLogin').hidden=info.authenticated;
+  $('applicationPrivate').hidden=!info.authenticated;
+  if(info.authenticated) await refreshApplications();
+  else if(!info.configured) toast('Configure applications.auth.password_hash dans config/local.php pour activer l’historique.');
+}
+async function applicationAction() {
+  const input={
+    id:currentApplication?.id??'',
+    revision:currentApplication?.revision??0,
+    company:$('applicationCompany').value,
+    position:$('applicationPosition').value,
+    status:$('applicationStatus').value,
+    offer:$('applicationOffer').value,
+    state:prepareState()
+  };
+  const button=$('applicationSave');
+  button.disabled=true;
+  try {
+    const result=await (await post('application_save',{application:input})).json();
+    await refreshApplications();
+    $('applicationList').value=result.id;
+    currentApplication={id:result.id,revision:result.revision};
+    toast(result.pendingCopies.length?'Candidature enregistrée ; copies en attente : '+result.pendingCopies.join(', '):'Candidature et PDF archivés.');
+  } catch(e) {toast(e.message);} finally {button.disabled=false;}
+}
+function attachApplications() {
+  $('accountLogin').addEventListener('click',async()=>{
+    try {
+      await post('login',{password:$('accountPassword').value});
+      $('accountPassword').value='';
+      await showAccount();
+    } catch(e) {toast(e.message);}
+  });
+  $('accountLogout').addEventListener('click',async()=>{
+    try {await post('logout',{});clearApplication();await showAccount();}
+    catch(e) {toast(e.message);}
+  });
+  $('applicationList').addEventListener('change',async()=>{
+    const id=$('applicationList').value;
+    if(!id) {clearApplication();return;}
+    try {
+      const {item}=await get('application',{id});
+      currentApplication={id:item.id,revision:item.revision};
+      $('applicationCompany').value=item.company;
+      $('applicationPosition').value=item.position;
+      $('applicationStatus').value=item.status;
+      $('applicationOffer').value=item.offer||'';
+      state=item.state;
+      clearAi();syncControls();
+      $('jobOffer').value=item.offer||'';
+      toast('Candidature et variante chargées.');
+    } catch(e) {toast(e.message);}
+  });
+  $('applicationSave').addEventListener('click',applicationAction);
+  $('applicationPdf').addEventListener('click',async()=>{
+    if(!currentApplication) {toast('Sélectionne une candidature.');return;}
+    try {
+      const url=new URL(window.CV_API_URL,location.href);
+      url.searchParams.set('action','application_pdf');
+      url.searchParams.set('id',currentApplication.id);
+      const response=await fetch(url,{credentials:'same-origin'});
+      if(!response.ok) throw Error('PDF indisponible');
+      const blob=await response.blob();
+      const href=URL.createObjectURL(blob);
+      const link=document.createElement('a');
+      link.href=href;link.download='candidature_'+currentApplication.id+'.pdf';
+      document.body.appendChild(link);link.click();link.remove();
+      setTimeout(()=>URL.revokeObjectURL(href),12000);
+    } catch(e) {toast(e.message);}
+  });
+  $('applicationDelete').addEventListener('click',async()=>{
+    if(!currentApplication || !confirm('Supprimer cette candidature de l’historique ?')) return;
+    try {
+      await post('application_delete',currentApplication);
+      clearApplication();await refreshApplications();toast('Candidature supprimée.');
+    } catch(e) {toast(e.message);}
+  });
+}
+
 function attach() {
+  attachApplications();
   $('tailor').addEventListener('click',tailor);
   $('discardAi').addEventListener('click',clearAi);
   $('acceptAi').addEventListener('click',()=>{
@@ -142,6 +240,6 @@ function attach() {
     state=data.state;variants=data.variants;
     const labels={};
     for(const [id,names] of Object.entries(data.profiles)) labels[id]=names.fr;
-    fillSelect($('profile'),labels);showVariants();syncControls();attach();
+    fillSelect($('profile'),labels);showVariants();syncControls();attach();await showAccount();
   } catch(e) {toast('Impossible d’initialiser le générateur : '+e.message);}
 })();
