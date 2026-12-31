@@ -1,6 +1,7 @@
  'use strict';
 let state=null;
 let variants={};
+let pendingAi=null;
 const $=id=>document.getElementById(id);
 const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let toastTimer=null;
@@ -49,13 +50,13 @@ function syncControls() {
   $('summary').value=(state.custom.summary??[]).join('\n');
 }
 function prepareState() {
-  // Do not accept section/experience edits from saved variants: always use profile defaults.
   return {profile:state.profile,lang:state.lang,region:state.region,template:state.template,
-    custom:{title:state.custom.title,summary:state.custom.summary}};
+    custom:{...state.custom,title:state.custom.title,summary:state.custom.summary}};
 }
 async function reloadBase(profile,lang) {
   const data=await get('base',{profile,lang});
   state=data.state;
+  clearAi();
   syncControls();
 }
 async function download(action,filename) {
@@ -71,9 +72,45 @@ async function download(action,filename) {
     toast('Fichier créé : '+filename);
   } catch(e) {toast(e.message);} finally {btn.disabled=false;}
 }
+function clearAi() {
+  pendingAi=null;
+  $('aiReview').hidden=true;
+  $('aiChanges').textContent='';
+}
+async function tailor() {
+  const offer=$('jobOffer').value.trim();
+  if (offer.length<60) {toast('Colle une offre de 60 caractères minimum.');return;}
+  const button=$('tailor');
+  button.disabled=true;
+  clearAi();
+  try {
+    const response=await post('tailor',{state:prepareState(),offer,provider:$('aiProvider').value});
+    const data=await response.json();
+    pendingAi=data.state;
+    const sections=(pendingAi.custom.sections||[]).map(s=>s.title+': '+s.items.join(', ')).join('\n');
+    const changes=Object.entries(pendingAi.custom.overrides||{}).map(([id,v])=>id+'\n'+JSON.stringify(v,null,2)).join('\n\n');
+    $('aiChanges').textContent='Moteur : '+data.provider+' / '+data.model+
+      '\n\nTitre : '+pendingAi.custom.title+
+      '\n\nRésumé :\n'+(pendingAi.custom.summary||[]).join('\n')+
+      '\n\nSections et expériences retenues :\n'+sections+
+      '\n\nReformulations :\n'+changes+
+      '\n\n'+data.notice;
+    $('aiReview').hidden=false;
+    toast('Proposition prête : vérifie-la avant de l’accepter.');
+  } catch(e) {toast(e.message);} finally {button.disabled=false;}
+}
 function attach() {
-  $('title').addEventListener('input',()=>state.custom.title=$('title').value);
-  $('summary').addEventListener('input',()=>state.custom.summary=$('summary').value.split('\n'));
+  $('tailor').addEventListener('click',tailor);
+  $('discardAi').addEventListener('click',clearAi);
+  $('acceptAi').addEventListener('click',()=>{
+    if (!pendingAi) return;
+    state=pendingAi;
+    clearAi();
+    syncControls();
+    toast('CV adapté appliqué. Tu peux générer le PDF ou sauvegarder une variante.');
+  });
+  $('title').addEventListener('input',()=>{state.custom.title=$('title').value;clearAi();});
+  $('summary').addEventListener('input',()=>{state.custom.summary=$('summary').value.split('\n');clearAi();});
   for(const key of ['region','template']) $(key).addEventListener('change',()=>state[key]=$(key).value);
   for(const key of ['profile','lang']) $(key).addEventListener('change',async()=>{
     try {await reloadBase($('profile').value,$('lang').value);$('variants').value='';}
@@ -83,10 +120,10 @@ function attach() {
     if(!$('variants').value) return;
     try {
       const data=await get('variant',{id:$('variants').value});
-      // Load only non-section customizations from older saved variants.
       state=data.state;
+      clearAi();
       syncControls();
-      toast('Variante chargée. Sections et expériences définies par le profil.');
+      toast('Variante chargée.');
     } catch(e) {toast(e.message);}
   });
   for(const action of ['pdf','tex','json']) $(action).addEventListener('click',()=>
