@@ -177,7 +177,7 @@ python3 tests/web_hosting_test.py   # Test de bout en bout : accès sans login P
 
 ## Personnalisation IA selon une offre d'emploi
 
-Dans l'interface Web, colle l'offre, choisis **Ollama** ou **OpenAI**, puis clique
+Dans l'interface Web, colle l'offre, choisis **Ollama**, **Gemini**, **Groq**, **Mistral** ou **OpenRouter**, puis clique
 **Proposer un CV adapté**. Le service retourne une proposition structurée
 (titre, résumé, ordre/sélection des sections et expériences, reformulations).
 La proposition est affichée pour vérification et **n'est appliquée qu'après
@@ -189,19 +189,21 @@ Les catalogues et profils d'origine ne sont jamais réécrits.
 - Ollama : installer Ollama localement et télécharger le modèle, par exemple
   `ollama pull llama3.1`. Par défaut : `http://127.0.0.1:11434`.
   Pour éviter les SSRF, seules les adresses locales prédéfinies sont autorisées.
-- OpenAI : définir la variable d'environnement **OPENAI_API_KEY** dans
-  l'environnement réel du processus PHP (PHP-FPM/Apache), et vérifier qu'elle
-  est disponible à PHP. Modèle par défaut : `gpt-4.1-mini`.
-  L'API OpenAI est facturée séparément de ChatGPT.
+- Gemini : variable serveur **GEMINI_API_KEY**, modèle par défaut `gemini-2.5-flash`.
+- Groq : **GROQ_API_KEY**, modèle par défaut `llama-3.3-70b-versatile`.
+- Mistral : **MISTRAL_API_KEY**, modèle par défaut `mistral-small-latest`.
+- OpenRouter : **OPENROUTER_API_KEY**, modèle par défaut `openrouter/auto`.
+- Chaque service nécessite un compte et une clé API distincts. Les modèles
+  disponibles, limites gratuites et tarifs dépendent du fournisseur et peuvent évoluer.
 - Copier `config/local.example.php` vers `config/local.php` pour choisir les
   modèles. Ce fichier est exclu de Git. Ne jamais exposer la clé au navigateur.
-- L'offre et le contenu du CV sont transmis au fournisseur choisi. Avec OpenAI,
+- L'offre et le contenu du CV sont transmis au fournisseur choisi. Avec Gemini, Groq, Mistral ou OpenRouter,
   les données quittent le serveur ; avec Ollama local, elles restent sur la machine.
-- **Ne pas exposer publiquement une API OpenAI facturable sans contrôle d'accès
+- **Ne pas exposer publiquement une API distante potentiellement facturable sans contrôle d'accès
   au niveau Apache/Nginx.** La limite de 30 secondes par session est seulement
   une protection minimale et ne remplace pas une authentification, un quota ou
   une limitation par IP au niveau du serveur.
 - Les instructions réduisent les inventions, mais **aucune IA ne garantit
   l'exactitude des reformulations**. Relire chaque proposition avant acceptation.
 - Tests : `php tests/smoke.php` et `php tests/ai_tailor_test.php`.
-  Les appels réels Ollama/OpenAI nécessitent un serveur et des clés configurés.
+  Les appels réels aux cinq fournisseurs nécessitent un serveur et des clés configurés.
