@@ -7,6 +7,7 @@ use Cv\Builder;
 use Cv\Renderer;
 use Cv\PdfCompiler;
 use Cv\AiTailor;
+use Cv\Applications;
 
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -20,7 +21,23 @@ function sendJson(mixed $result,int $status=200): never {
 }
 try {
     $action=(string)($_GET['action']??'');
+    $localFile=$appRoot.'/config/local.php';
+    $local=is_file($localFile) ? require $localFile : [];
+    $auth=is_array($local['applications']['auth']??null) ? $local['applications']['auth'] : [];
+    $authenticated=!empty($_SESSION['cv_account']) && $_SESSION['cv_account']==='owner';
     if ($_SERVER['REQUEST_METHOD']==='GET') {
+        if ($action==='auth_status') sendJson(['authenticated'=>$authenticated,'configured'=>!empty($auth['password_hash'])]);
+        if (in_array($action,['applications','application','application_pdf'],true)) {
+            if (!$authenticated) sendJson(['error'=>'Connexion requise'],401);
+            $store=new Applications($appRoot);
+            if ($action==='applications') sendJson(['items'=>$store->list('owner')]);
+            if ($action==='application') sendJson(['item'=>$store->get((string)($_GET['id']??''),'owner')]);
+            $pdf=$store->pdf((string)($_GET['id']??''),'owner');
+            header('Content-Type: application/pdf');
+            header('Content-Disposition: attachment; filename="candidature.pdf"');
+            header('Content-Length: '.strlen($pdf));
+            echo $pdf; exit;
+        }
         if ($action==='initial') {
             $lang=(string)($_GET['lang']??'fr');
             $profile=(string)($_GET['profile']??'standard');
@@ -52,6 +69,36 @@ try {
     }
     if ((int)($_SERVER['CONTENT_LENGTH']??0)>700000) sendJson(['error'=>'Requête trop volumineuse'],413);
     $payload=json_decode((string)file_get_contents('php://input'),true,512,JSON_THROW_ON_ERROR);
+    if ($action==='login') {
+        $last=(int)($_SESSION['login_last']??0);
+        $attempts=(int)($_SESSION['login_attempts']??0);
+        if ($attempts>=5 && $last>time()-300) sendJson(['error'=>'Trop de tentatives, réessaie plus tard'],429);
+        $valid=!empty($auth['password_hash']) && is_string($auth['password_hash']) && password_verify((string)($payload['password']??''),$auth['password_hash']);
+        if (!$valid) {
+            $_SESSION['login_attempts']=$last>time()-300 ? $attempts+1 : 1;
+            $_SESSION['login_last']=time();
+            sendJson(['error'=>'Identifiants incorrects'],401);
+        }
+        session_regenerate_id(true);
+        $_SESSION['cv_account']='owner';
+        $_SESSION['login_attempts']=0;
+        sendJson(['authenticated'=>true]);
+    }
+    if ($action==='logout') { unset($_SESSION['cv_account']); session_regenerate_id(true); sendJson(['authenticated'=>false]); }
+    if (in_array($action,['application_save','application_delete'],true)) {
+        if (!$authenticated) sendJson(['error'=>'Connexion requise'],401);
+        $store=new Applications($appRoot);
+        if ($action==='application_delete') {
+            $store->delete((string)($payload['id']??''),'owner',(int)($payload['revision']??-1));
+            sendJson(['ok'=>true]);
+        }
+        $input=$payload['application']??null;
+        if (!is_array($input)) throw new RuntimeException('Candidature absente');
+        $cv=$builder->build($input['state']??[]);
+        if (function_exists('set_time_limit')) @set_time_limit(120);
+        $pdf=(new PdfCompiler($repo->root()))->compile(Renderer::latex($cv));
+        sendJson($store->save('owner',$input,$pdf));
+    }
     $state=$payload['state']??null;
     if (!is_array($state)) throw new RuntimeException('Configuration absente');
     if ($action==='tailor') {
