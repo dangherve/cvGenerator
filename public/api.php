@@ -55,6 +55,10 @@ try {
     $state=$payload['state']??null;
     if (!is_array($state)) throw new RuntimeException('Configuration absente');
     if ($action==='tailor') {
+        // Basic per-session throttle; protect the site at Apache/Nginx too.
+        $last=(int)($_SESSION['last_ai_request']??0);
+        if ($last>time()-30) sendJson(['error'=>'Attends 30 secondes entre deux analyses.'],429);
+        $_SESSION['last_ai_request']=time();
         $offer=(string)($payload['offer']??'');
         $provider=(string)($payload['provider']??'');
         $draft=(new AiTailor($repo,$builder))->propose($state,$offer,$provider);
