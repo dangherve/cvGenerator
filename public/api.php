@@ -6,6 +6,7 @@ use Cv\Repository;
 use Cv\Builder;
 use Cv\Renderer;
 use Cv\PdfCompiler;
+use Cv\AiTailor;
 
 header('X-Content-Type-Options: nosniff');
 header('Cache-Control: no-store');
@@ -39,10 +40,6 @@ try {
             $id=(string)($_GET['id']??'');
             $variant=$repo->variant($id);
             $state=array_intersect_key($variant,array_flip(['profile','lang','region','template','custom']));
-            // Historical variants may contain section edits; do not expose them in this UI.
-            if (isset($state['custom']) && is_array($state['custom'])) {
-                unset($state['custom']['sections'], $state['custom']['overrides']);
-            }
             $builder->build($state);
             sendJson(['state'=>$state]);
         }
@@ -57,9 +54,14 @@ try {
     $payload=json_decode((string)file_get_contents('php://input'),true,512,JSON_THROW_ON_ERROR);
     $state=$payload['state']??null;
     if (!is_array($state)) throw new RuntimeException('Configuration absente');
-    if (isset($state['custom']) && is_array($state['custom'])) {
-        unset($state['custom']['sections'], $state['custom']['overrides']);
+    if ($action==='tailor') {
+        $offer=(string)($payload['offer']??'');
+        $provider=(string)($payload['provider']??'');
+        $draft=(new AiTailor($repo,$builder))->propose($state,$offer,$provider);
+        sendJson($draft);
     }
+    // AI variants may contain sections/overrides. These are allowed only after
+    // the user explicitly accepts the proposed draft in the browser.
     $cv=$builder->build($state); // also validate each saved variant
     if ($action==='save') {
         $id=$repo->saveVariant($state,(string)($payload['name']??''));
