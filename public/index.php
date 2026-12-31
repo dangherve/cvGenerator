@@ -36,7 +36,24 @@ $baseUrl = ($webDir === '/' || $webDir === '.') ? '/' : rtrim($webDir, '/').'/';
    <div class="section-heading"><h2>Profil professionnel</h2><small>Une phrase par ligne ; vide = aucun résumé</small></div>
    <textarea id="summary" rows="5" placeholder="Résumé professionnel..."></textarea>
   </section>
-
+  <section class="panel" id="ai-panel">
+   <div class="section-heading"><h2>Correspondance avec une offre d'emploi</h2><small>Réécriture du CV complet par IA</small></div>
+   <p>Colle une offre d'emploi et choisis le moteur. Le CV source ne sera jamais modifié. Relis toutes les affirmations avant d'accepter.</p>
+   <label>Moteur IA
+    <select id="aiProvider"><option value="ollama">Ollama (local)</option><option value="openai">API OpenAI (serveur)</option></select>
+   </label>
+   <label>Offre d'emploi
+    <textarea id="jobOffer" rows="10" maxlength="20000" placeholder="Colle ici le texte complet de l'offre..."></textarea>
+   </label>
+   <button type="button" id="tailor" class="primary">Proposer un CV adapté</button>
+   <div id="aiReview" hidden>
+    <h3>Proposition à vérifier</h3>
+    <p>Vérifie notamment les compétences, responsabilités et réalisations. La proposition ne sera appliquée qu'après confirmation.</p>
+    <pre id="aiChanges" style="white-space:pre-wrap;max-height:440px;overflow:auto"></pre>
+    <button type="button" id="acceptAi" class="primary">Accepter la proposition</button>
+    <button type="button" id="discardAi" class="secondary">Rejeter</button>
+   </div>
+  </section>
  </div>
 </main>
 <div id="toast" role="status" aria-live="polite"></div>
