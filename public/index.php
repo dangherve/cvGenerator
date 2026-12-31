@@ -40,7 +40,7 @@ $baseUrl = ($webDir === '/' || $webDir === '.') ? '/' : rtrim($webDir, '/').'/';
    <div class="section-heading"><h2>Correspondance avec une offre d'emploi</h2><small>Réécriture du CV complet par IA</small></div>
    <p>Colle une offre d'emploi et choisis le moteur. Le CV source ne sera jamais modifié. Relis toutes les affirmations avant d'accepter.</p>
    <label>Moteur IA
-    <select id="aiProvider"><option value="ollama">Ollama (local)</option><option value="openai">API OpenAI (serveur)</option></select>
+    <select id="aiProvider"><option value="ollama">Ollama (local)</option><option value="gemini">Google Gemini</option><option value="groq">Groq</option><option value="mistral">Mistral AI</option><option value="openrouter">OpenRouter</option></select>
    </label>
    <label>Offre d'emploi
     <textarea id="jobOffer" rows="10" maxlength="20000" placeholder="Colle ici le texte complet de l'offre..."></textarea>
