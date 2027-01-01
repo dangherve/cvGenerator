@@ -22,7 +22,8 @@ Le dépôt fonctionne immédiatement avec des exemples fictifs dans `data/catalo
 - Extensions PHP JSON, session, `iconv` ou `mbstring`.
 - **XeLaTeX** et les paquets TeX requis par `kyvernitis-resume.cls` (`fontspec`, `plex-sans`, `fontawesome5`, `geometry`, `tabularx`, `parskip`, `changepage`, `scalerel`, `tasks`, `pgffor`, `enumitem`, `etoolbox`). `latexmk` **n'est pas nécessaire**.
 - La fonction PHP **`proc_open` doit être autorisée**, afin que PHP puisse lancer XeLaTeX avec les droits de l'utilisateur du serveur Web. Si un hébergeur désactive `proc_open`, il ne pourra pas compiler les PDF, même avec XeLaTeX installé.
-- Le compte PHP doit pouvoir écrire dans `var/variants` et `var/generated` (en dehors de l'espace Web public).
+- Pour **générer un PDF**, PHP écrit uniquement dans un sous-dossier temporaire privé (permissions `0700`) de `sys_get_temp_dir()` — généralement `/tmp`. Le dossier est supprimé après compilation, même en cas d'échec. Aucun droit d'écriture sur `var/generated` n'est nécessaire.
+- Pour **sauvegarder des variantes et des candidatures**, le compte PHP doit toujours pouvoir écrire respectivement dans `var/variants` et `var/applications` (en dehors de l'espace Web public). Ce sont des données persistantes, pas des fichiers temporaires.
 - Pour Internet, **HTTPS** est vivement recommandé : les CV circulent entre le navigateur et le serveur.
 
 ## Accès Web
@@ -153,7 +154,7 @@ config/profiles/         Profils standard et spécialisés, français/anglais
 data/catalog/            Catalogue des expériences et compétences
 config/local.example.php Exemple de config privée
 var/variants/            Variantes sauvegardées
-var/generated/           Répertoires temporaires de compilation PDF
+/tmp/cv-*/              Dossiers 0700 de compilation XeLaTeX, nettoyés automatiquement
 legacy/                  Classe LaTeX et fonctions de migration (sans CV personnels)
 ```
 
@@ -163,6 +164,7 @@ Les fichiers JSON sont la source de données de la nouvelle application. Changer
 
 ```bash
 php tests/smoke.php
+php tests/pdf_temp_test.php
 python3 tests/web_hosting_test.py   # Test de bout en bout : accès sans login PHP, CSRF, API, PDF, variante et /cv/
 ```
 

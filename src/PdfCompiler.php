@@ -6,7 +6,7 @@ use RuntimeException;
 final class PdfCompiler {
     public function __construct(private string $root) {}
 
-    /** Compile in the private writable var/ directory, never below document root. */
+    /** Compile inside an isolated 0700 subdirectory in PHP's system temp directory. */
     public function compile(string $latex): string {
         if (!function_exists('proc_open')) {
             throw new RuntimeException('Le serveur PHP doit autoriser proc_open pour lancer XeLaTeX.');
@@ -17,12 +17,18 @@ final class PdfCompiler {
         $xelatex = $settings['xelatex_bin'] ?? getenv('CV_BUILDER_XELATEX_BIN') ?: 'xelatex';
         if (!is_string($xelatex) || $xelatex === '') throw new RuntimeException('Chemin XeLaTeX invalide');
 
-        $scratch = $this->root.'/var/generated';
-        if (!is_dir($scratch) && !@mkdir($scratch, 0700, true)) {
-            throw new RuntimeException('Dossier var/generated indisponible.');
+        // XeLaTeX outputs are ephemeral; var/ is reserved for persistent
+        // saved variants and application archives, not PDF build scratch.
+        $scratch = rtrim(sys_get_temp_dir(), '/');
+        if ($scratch === '' || !is_dir($scratch) || !is_writable($scratch)) {
+            throw new RuntimeException('Le répertoire temporaire système est inaccessible.');
         }
-        $work = $scratch.'/cv-'.bin2hex(random_bytes(8));
-        if (!@mkdir($work, 0700)) throw new RuntimeException('Impossible de créer un dossier temporaire privé.');
+        // A fresh unpredictable name avoids collisions between concurrent
+        // requests and keeps source/log/PDF files private to the PHP user.
+        $work = $scratch.'/cv-'.bin2hex(random_bytes(12));
+        if (!@mkdir($work, 0700)) {
+            throw new RuntimeException('Impossible de créer un dossier temporaire privé dans '.$scratch.'.');
+        }
         try {
             if (!copy($this->root.'/legacy/kyvernitis-resume.cls', $work.'/kyvernitis-resume.cls')) {
                 throw new RuntimeException('Classe LaTeX introuvable.');
