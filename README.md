@@ -248,3 +248,20 @@ Test de stockage (PHP CLI et PDO SQLite nécessaires) :
 ```bash
 php -d zend.assertions=1 -d assert.exception=1 tests/applications_test.php
 ```
+
+## Restauration du CV original et source unique pour le site
+
+Les données originales de l'ancien site (cv_fr4.php, cv_en4.php, config_cv2.php) ont été converties hors des dépôts GitHub en un paquet privé.
+Le paquet contient deux catalogues : data/catalog/fr.json et data/catalog/en.json (84 fiches par langue), plus les six profils config/profiles/*.json.
+
+Sauvegarder les catalogues/profils locaux avant extraction. Installer ces fichiers uniquement dans le répertoire privé cvGenerator, jamais dans le DocumentRoot public. Ils sont ignorés par Git.
+
+Vérifier l'installation avec :
+
+    php bin/check-catalog.php
+
+Les données personnelles d'identité et de contact restent dans config/local.php. Les anciennes coordonnées ne sont pas recopiées automatiquement car elles peuvent être obsolètes.
+La feuille ODS de vol n'était pas dans l'archive : aucune heure de vol n'a été inventée.
+
+Source unique : modifier expériences, dates, compétences et projets historiques uniquement dans les deux catalogues privés cvGenerator. Les CV PDF utilisent les fiches complètes ; le portfolio website lit ces mêmes fiches et n'en affiche qu'une version résumée.
+Le site conserve séparément ses textes marketing, médias, projets sans équivalent CV et heures de vol ODS.
