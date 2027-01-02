@@ -272,3 +272,7 @@ php tests/smoke.php
 Le fichier `config/local.php` n'est **pas** commité : il contient l'identité, les coordonnées éventuelles et les secrets/jetons de fournisseurs IA. Les coordonnées historiques, potentiellement périmées, n'ont pas été récupérées automatiquement. Les catalogues/profils versionnés ne contiennent pas d'adresses e-mail ni de clés d'API.
 
 Les heures de vol du site web continuent de provenir du fichier ODS existant et ne sont pas copiées dans ce catalogue.
+
+## Projection website depuis la source JSON unique
+
+Les métadonnées `website.experienceGroup`, `website.skillGroups` et `website.projectId` dans les catalogues FR/EN déterminent quelles fiches apparaissent sur le portfolio. Les faits (titre, dates, employeur, descriptions, réalisations, mots-clés) restent dans ces mêmes fiches JSON. Le site ne maintient plus de deuxième historique professionnel dans ses fichiers PHP. Les projets sans correspondance CV, les médias et les textes de présentation restent propres au site.

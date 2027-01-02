@@ -7,7 +7,10 @@
     "place": "Self employed",
     "description": "Software, embedded systems, and electronics project development, as well as the execution of professional assignments and personal projects in software development, embedded systems, and IT infrastructure.",
     "bullets": [],
-    "details": ""
+    "details": "",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Opal": {
     "id": "Opal",
@@ -25,7 +28,10 @@
       "Analyzed and debugged issues in an environment combining software, hardware, FPGA, and network/bus communications",
       "Worked in a real-time systems environment involving software-hardware interaction, requiring rigor, traceability, and a strong understanding of the overall system architecture"
     ],
-    "details": "C/C++, real time, Linux, Windows, FPGA, Modbus, CAN."
+    "details": "C/C++, real time, Linux, Windows, FPGA, Modbus, CAN.",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Omni": {
     "id": "Omni",
@@ -41,7 +47,10 @@
       "Management of Linux systems and interconnected services in a robotics environment",
       "Analysis and resolution of issues related to development, deployment, and runtime environments"
     ],
-    "details": "Terraform, Docker, Drone CI, AWS, Python, Bash, Linux."
+    "details": "Terraform, Docker, Drone CI, AWS, Python, Bash, Linux.",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Nova": {
     "id": "Nova",
@@ -58,7 +67,10 @@
       "Analysis of interactions between the various components of a distributed architecture.",
       "Collaboration with development teams to improve the reliability and control of deployment environments."
     ],
-    "details": "Ansible, Terraform, AWS, Linux, Python, C++, Go"
+    "details": "Ansible, Terraform, AWS, Linux, Python, C++, Go",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "TA": {
     "id": "TA",
@@ -68,7 +80,10 @@
     "place": "Self employed",
     "description": "Software, embedded systems, and electronics project development.",
     "bullets": [],
-    "details": ""
+    "details": "",
+    "website": {
+      "experienceGroup": 1
+    }
   },
   "Cae": {
     "id": "Cae",
@@ -83,7 +98,10 @@
       "Participation in the design of various types of simulation devices, including flight simulators, flight training devices, and integrated procedural training devices.",
       "System integration and validation in a real-time environment"
     ],
-    "details": "C++, Real time, Simulation, Avionics, ATC, TCAS, TAWS, WXR, GWX"
+    "details": "C++, Real time, Simulation, Avionics, ATC, TCAS, TAWS, WXR, GWX",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Cel": {
     "id": "Cel",
@@ -99,7 +117,10 @@
       "Preparation of technical documentation and test reports",
       "Development in a real-time embedded environment"
     ],
-    "details": "C, VB.NET, QNX."
+    "details": "C, VB.NET, QNX.",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Cmc": {
     "id": "Cmc",
@@ -114,7 +135,10 @@
       "Design and execution of LLT and HLT unit tests",
       "Work in a development environment compliant with aviation certification requirements"
     ],
-    "details": "PFD, SVS, DO-178B Level B/C, C++."
+    "details": "PFD, SVS, DO-178B Level B/C, C++.",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Thales": {
     "id": "Thales",
@@ -130,7 +154,10 @@
       "Development and execution of LLT and HLT unit tests",
       "Collaboration with development and verification teams"
     ],
-    "details": "SCADE, TCL, DO-178B Level A/D, embedded systems, avionics"
+    "details": "SCADE, TCL, DO-178B Level A/D, embedded systems, avionics",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Stages": {
     "id": "Stages",
@@ -145,7 +172,10 @@
       "École Polytechnique de Montréal: Study of different architecture with RESP-SIM (4 months)",
       "Laboratoire d'Astrophysique de Bordeaux: Creation of the software part for high speed analog-to-digital converter project (4 months)"
     ],
-    "details": ""
+    "details": "",
+    "website": {
+      "experienceGroup": 0
+    }
   },
   "Dev": {
     "id": "Dev",
@@ -166,7 +196,10 @@
       "Implemented and experimented with network communications and communication buses",
       "Prepared technical documentation and analyzed issues during integration and debugging phases"
     ],
-    "details": "C/C++, Embedded Linux , Android, Arduino, Raspberry pi, Web(PHP/JS/HTML)"
+    "details": "C/C++, Embedded Linux , Android, Arduino, Raspberry pi, Web(PHP/JS/HTML)",
+    "website": {
+      "experienceGroup": 1
+    }
   },
   "AdminSys": {
     "id": "AdminSys",
@@ -186,7 +219,10 @@
       "Maintained and evolved an infrastructure composed of interconnected systems",
       "Implemented backup, monitoring, and automation solutions"
     ],
-    "details": "System administration, Apache, Postfix, Bind, OpenVpn, Linux, Ansible"
+    "details": "System administration, Apache, Postfix, Bind, OpenVpn, Linux, Ansible",
+    "website": {
+      "experienceGroup": 1
+    }
   },
   "EntrepriseVelo": {
     "id": "EntrepriseVelo",
@@ -206,7 +242,10 @@
       "Definition of the product's technical architecture",
       "Integration of electronic and software components"
     ],
-    "details": "Product development, Embedded firmware, Electronics, prototyping, Entrepreneurship, project management"
+    "details": "Product development, Embedded firmware, Electronics, prototyping, Entrepreneurship, project management",
+    "website": {
+      "experienceGroup": 1
+    }
   },
   "Equitation": {
     "id": "Equitation",
@@ -436,7 +475,10 @@
     "place": "",
     "description": "Project aiming the research phase for a pre-prototype for an embeddedsystem who avoids crash of aircraft model making.",
     "bullets": [],
-    "details": "Spartan 6, Embedded Linux, Aeronautics"
+    "details": "Spartan 6, Embedded Linux, Aeronautics",
+    "website": {
+      "projectId": "pilot-assistance"
+    }
   },
   "Uav": {
     "id": "Uav",
@@ -476,7 +518,10 @@
     "place": "",
     "description": "Ligh system front and rear for bike with turn and brake indicator",
     "bullets": [],
-    "details": "Arduino, Led strip, Toughness (Hostile environement: IP67)"
+    "details": "Arduino, Led strip, Toughness (Hostile environement: IP67)",
+    "website": {
+      "projectId": "bike-lighting"
+    }
   },
   "Credit": {
     "id": "Credit",
@@ -565,7 +610,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "C, C++, PHP, Python, Scheme, VHDL, Go"
+    "details": "C, C++, PHP, Python, Scheme, VHDL, Go",
+    "website": {
+      "skillGroups": [
+        0
+      ]
+    }
   },
   "ProgSys": {
     "id": "ProgSys",
@@ -575,7 +625,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "IPC, concurrent computing (Multi-threading, Multi-processing), embedded programming, drivers"
+    "details": "IPC, concurrent computing (Multi-threading, Multi-processing), embedded programming, drivers",
+    "website": {
+      "skillGroups": [
+        0
+      ]
+    }
   },
   "Emb": {
     "id": "Emb",
@@ -585,7 +640,13 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "FPGA, ARM, SBC (Rasberry PI, Orange PI...), Arduino, Gyroscope, Accelerometer"
+    "details": "FPGA, ARM, SBC (Rasberry PI, Orange PI...), Arduino, Gyroscope, Accelerometer",
+    "website": {
+      "skillGroups": [
+        0,
+        1
+      ]
+    }
   },
   "Protocol": {
     "id": "Protocol",
@@ -595,7 +656,13 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "Modbus, Zigbee, Bluetooth, I2C, SPI, SERIE"
+    "details": "Modbus, Zigbee, Bluetooth, I2C, SPI, SERIE",
+    "website": {
+      "skillGroups": [
+        0,
+        1
+      ]
+    }
   },
   "Linux": {
     "id": "Linux",
@@ -605,7 +672,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "Bash, Docker, Kernel, Drivers , Virtualization"
+    "details": "Bash, Docker, Kernel, Drivers , Virtualization",
+    "website": {
+      "skillGroups": [
+        0
+      ]
+    }
   },
   "AnnexeE": {
     "id": "AnnexeE",
@@ -639,7 +711,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "C, C++, Python, Scheme, JAVA, Go, Bash, PHP, .Net"
+    "details": "C, C++, Python, Scheme, JAVA, Go, Bash, PHP, .Net",
+    "website": {
+      "skillGroups": [
+        2
+      ]
+    }
   },
   "AppliLocielAvio": {
     "id": "AppliLocielAvio",
@@ -649,7 +726,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "DOORS, Clearcase, Scade, MATLAB, Simulink"
+    "details": "DOORS, Clearcase, Scade, MATLAB, Simulink",
+    "website": {
+      "skillGroups": [
+        2
+      ]
+    }
   },
   "HwAvio": {
     "id": "HwAvio",
@@ -659,7 +741,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN"
+    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN",
+    "website": {
+      "skillGroups": [
+        2
+      ]
+    }
   },
   "StandardsAvio": {
     "id": "StandardsAvio",
@@ -669,7 +756,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "DO178 B/C, DO254, UML, Design Patterns"
+    "details": "DO178 B/C, DO254, UML, Design Patterns",
+    "website": {
+      "skillGroups": [
+        2
+      ]
+    }
   },
   "AppliAvio": {
     "id": "AppliAvio",
@@ -753,7 +845,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN, SBC (Rasberry PI, Orange PI...), Arduino, Gyroscope, Accelerometer"
+    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN, SBC (Rasberry PI, Orange PI...), Arduino, Gyroscope, Accelerometer",
+    "website": {
+      "skillGroups": [
+        1
+      ]
+    }
   },
   "Poly": {
     "id": "Poly",
@@ -791,7 +888,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "C, C++,  Python, Scheme, JAVA, Go, PHP, .Net"
+    "details": "C, C++,  Python, Scheme, JAVA, Go, PHP, .Net",
+    "website": {
+      "skillGroups": [
+        3
+      ]
+    }
   },
   "Admin": {
     "id": "Admin",
@@ -801,7 +903,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "BASH, Ansible, Apache, Postfix, Dovecot, Bind, OpenVPN"
+    "details": "BASH, Ansible, Apache, Postfix, Dovecot, Bind, OpenVPN",
+    "website": {
+      "skillGroups": [
+        3
+      ]
+    }
   },
   "Devops": {
     "id": "Devops",
@@ -811,7 +918,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "Containerization and orchestration (Docker/Kubernates ), Cloud computing(AWS, Azure...)"
+    "details": "Containerization and orchestration (Docker/Kubernates ), Cloud computing(AWS, Azure...)",
+    "website": {
+      "skillGroups": [
+        3
+      ]
+    }
   },
   "Outils": {
     "id": "Outils",
@@ -821,7 +933,12 @@
     "place": "",
     "description": "",
     "bullets": [],
-    "details": "UML, Design Pattern, IA(Prolog,Algorithme Génétiques, Reseaux de neurones...), BDD(MariaDB, Oracle..)"
+    "details": "UML, Design Pattern, IA(Prolog,Algorithme Génétiques, Reseaux de neurones...), BDD(MariaDB, Oracle..)",
+    "website": {
+      "skillGroups": [
+        3
+      ]
+    }
   },
   "Annexe": {
     "id": "Annexe",
@@ -915,7 +1032,10 @@
     "place": "",
     "description": "Realisation of an weather station with different sensors",
     "bullets": [],
-    "details": "Ardruino, Wireless comunication, Electronics communication"
+    "details": "Ardruino, Wireless comunication, Electronics communication",
+    "website": {
+      "projectId": "weather-station"
+    }
   },
   "Serveur": {
     "id": "Serveur",
