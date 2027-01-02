@@ -1,0 +1,950 @@
+{
+  "TA2": {
+    "id": "TA2",
+    "title": "Software Developer / Engineer",
+    "date": "2024-2026",
+    "dateFull": "",
+    "place": "Self employed",
+    "description": "Software, embedded systems, and electronics project development, as well as the execution of professional assignments and personal projects in software development, embedded systems, and IT infrastructure.",
+    "bullets": [],
+    "details": ""
+  },
+  "Opal": {
+    "id": "Opal",
+    "title": "DRIVERS Software Developer",
+    "date": "2023-2024",
+    "dateFull": "09/2023-09/2024",
+    "place": "Opal-rt",
+    "description": "Contributed to the development of a real-time simulator based on a PC/FPGA architecture, running on Windows and Linux",
+    "bullets": [
+      "Developed and maintained drivers and communication interfaces, including Modbus and CAN",
+      "Analyzed interfaces between the system's various software and hardware components",
+      "Contributed to the evolution and improvement of software tools supporting the simulator",
+      "Developed and maintained software components in C/C++",
+      "Contributed to improving technical documentation",
+      "Analyzed and debugged issues in an environment combining software, hardware, FPGA, and network/bus communications",
+      "Worked in a real-time systems environment involving software-hardware interaction, requiring rigor, traceability, and a strong understanding of the overall system architecture"
+    ],
+    "details": "C/C++, real time, Linux, Windows, FPGA, Modbus, CAN."
+  },
+  "Omni": {
+    "id": "Omni",
+    "title": "Devops",
+    "date": "2020-2022",
+    "dateFull": "11/2020-12/2022",
+    "place": "Omnirobotic",
+    "description": "Contributed to the design and administration of the DevOps infrastructure required for the development of robotic systems",
+    "bullets": [
+      "Design and maintenance of CI/CD pipelines based on Drone CI and Docker",
+      "Development of a system enabling developers to deploy on-demand development environments closely matching production",
+      "Development of automation tools and scripts using Python and Bash",
+      "Management of Linux systems and interconnected services in a robotics environment",
+      "Analysis and resolution of issues related to development, deployment, and runtime environments"
+    ],
+    "details": "Terraform, Docker, Drone CI, AWS, Python, Bash, Linux."
+  },
+  "Nova": {
+    "id": "Nova",
+    "title": "Devops",
+    "date": "2019-2020",
+    "dateFull": "09/2019-09/2020",
+    "place": "Novaquark",
+    "description": "Contributed to the design and management of the cloud infrastructure for a client/server video game built using multiple technologies, including Go, Python, and C++:",
+    "bullets": [
+      "Development and maintenance of automation and deployment scripts using Ansible.",
+      "Participation in the implementation of on-demand development environments in the cloud.",
+      "Automation of AWS EC2, VPS, and RDS infrastructure provisioning using Terraform.",
+      "Development of administration tools and scripts in Python and BASH.",
+      "Analysis of interactions between the various components of a distributed architecture.",
+      "Collaboration with development teams to improve the reliability and control of deployment environments."
+    ],
+    "details": "Ansible, Terraform, AWS, Linux, Python, C++, Go"
+  },
+  "TA": {
+    "id": "TA",
+    "title": "Software developer / Engineer",
+    "date": "2018-2019",
+    "dateFull": "06/2016-11/2017",
+    "place": "Self employed",
+    "description": "Software, embedded systems, and electronics project development.",
+    "bullets": [],
+    "details": ""
+  },
+  "Cae": {
+    "id": "Cae",
+    "title": "Technical Associate, Vehicule Simulation",
+    "date": "2016-2017",
+    "dateFull": "06/2016-11/2017",
+    "place": "Consultant at CAE Montréal",
+    "description": "Contributed to the development of flight simulators for various aerospace programs, including the C Series and Embraer 145.",
+    "bullets": [
+      "Development of software systems for the simulation of aircraft systems.",
+      "Development of Air Traffic Control (ATC), TCAS, EGPWS/TAWS, and weather radar systems.",
+      "Participation in the design of various types of simulation devices, including flight simulators, flight training devices, and integrated procedural training devices.",
+      "System integration and validation in a real-time environment"
+    ],
+    "details": "C++, Real time, Simulation, Avionics, ATC, TCAS, TAWS, WXR, GWX"
+  },
+  "Cel": {
+    "id": "Cel",
+    "title": "Software engineer",
+    "date": "2015-2016",
+    "dateFull": "02/2015-04/2016",
+    "place": "CEL Aerospace Longueuil",
+    "description": "Development and maintenance of a test bench for aircraft engines",
+    "bullets": [
+      "Integration of new engines into the existing solution",
+      "Development and improvement of software drivers",
+      "Development and execution of test plans",
+      "Preparation of technical documentation and test reports",
+      "Development in a real-time embedded environment"
+    ],
+    "details": "C, VB.NET, QNX."
+  },
+  "Cmc": {
+    "id": "Cmc",
+    "title": "Programmer C++",
+    "date": "2014",
+    "dateFull": "08/2014-10/2014",
+    "place": "Consultant at CMC Electronics/Esterline Montréal",
+    "description": "Contributed to the development of synthetic vision systems for avionics applications",
+    "bullets": [
+      "Analysis and preparation of system specifications",
+      "Development of features in C++",
+      "Design and execution of LLT and HLT unit tests",
+      "Work in a development environment compliant with aviation certification requirements"
+    ],
+    "details": "PFD, SVS, DO-178B Level B/C, C++."
+  },
+  "Thales": {
+    "id": "Thales",
+    "title": "Software developer",
+    "date": "2012-2014",
+    "dateFull": "12/2012-08/2014",
+    "place": "Thales Canada Avionics Division",
+    "description": "Contributed to the development of software flight control computer used in aerospace applications",
+    "bullets": [
+      "Analysis, preparation, and review of design and specification documents",
+      "Design and development of software components based on detailed specifications",
+      "Software development in an environment subject to DO-178B certification requirements",
+      "Development and execution of LLT and HLT unit tests",
+      "Collaboration with development and verification teams"
+    ],
+    "details": "SCADE, TCL, DO-178B Level A/D, embedded systems, avionics"
+  },
+  "Stages": {
+    "id": "Stages",
+    "title": "Several internships",
+    "date": "2008-2011",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [
+      "Aircalin: Development of a tool allowing personal management (2 months)",
+      "Société Le Nickel: Module design for GLPI(2 months) 2009",
+      "École Polytechnique de Montréal: Study of different architecture with RESP-SIM (4 months)",
+      "Laboratoire d'Astrophysique de Bordeaux: Creation of the software part for high speed analog-to-digital converter project (4 months)"
+    ],
+    "details": ""
+  },
+  "Dev": {
+    "id": "Dev",
+    "title": "Developer/Engineer",
+    "date": "2009-2026",
+    "dateFull": "",
+    "place": "Self employed",
+    "description": "Developed software, embedded, and electronics projects, with a strong focus on hardware/software integration, system interfaces, and solution reliability",
+    "bullets": [
+      "Developed board game adaptations for the Board Game Arena platform, including SHOKOBA and VIZIA",
+      "Contributed to various open-source projects, analyzing and integrating existing code and software components",
+      "Designed and developed electronic prototypes and embedded, interconnected systems based on microcontrollers and single-board computers",
+      "Developed software and firmware in C/C++ and Python",
+      "Developed solutions using embedded Linux, Raspberry Pi, and Arduino",
+      "Developed web applications and interfaces using PHP, JavaScript, and HTML",
+      "Integrated hardware, software, and systems to build functional prototypes",
+      "Analyzed hardware and software architectures, as well as communication interfaces between components",
+      "Implemented and experimented with network communications and communication buses",
+      "Prepared technical documentation and analyzed issues during integration and debugging phases"
+    ],
+    "details": "C/C++, Embedded Linux , Android, Arduino, Raspberry pi, Web(PHP/JS/HTML)"
+  },
+  "AdminSys": {
+    "id": "AdminSys",
+    "title": "System Administrator",
+    "date": "2009-2026",
+    "dateFull": "",
+    "place": "Self employed",
+    "description": "Designed, deployed, and administered a multi-system IT infrastructure consisting of approximately ten workstations and multiple network services",
+    "bullets": [
+      "Deployed and administered Linux services, including DNS, web, email, VPN, and database services",
+      "Configured and maintained Internet-facing services",
+      "Implemented VPNs and access control mechanisms to secure communications",
+      "Monitored services and analyzed incidents to ensure system availability",
+      "Automated administration tasks using Ansible, Bash, and Python",
+      "Managed physical and virtual servers as well as cloud environments",
+      "Analyzed interactions between services, networks, and systems to diagnose and resolve issues",
+      "Maintained and evolved an infrastructure composed of interconnected systems",
+      "Implemented backup, monitoring, and automation solutions"
+    ],
+    "details": "System administration, Apache, Postfix, Bind, OpenVpn, Linux, Ansible"
+  },
+  "EntrepriseVelo": {
+    "id": "EntrepriseVelo",
+    "title": "Feasibility study for using my Bike project as Business",
+    "date": "2018-2026",
+    "dateFull": "",
+    "place": "Business development",
+    "description": "Development of a smart bicycle lighting system, from initial concept through prototype development",
+    "bullets": [
+      "Business plan development and product definition",
+      "Fundraising and preparation of a crowdfunding campaign",
+      "Research and selection of partners for electronic and industrial design",
+      "Embedded firmware development",
+      "Coordination of technical aspects with various suppliers and partners",
+      "Experimentation, prototyping, and validation of different technical solutions",
+      "Analysis of hardware and software system constraints",
+      "Definition of the product's technical architecture",
+      "Integration of electronic and software components"
+    ],
+    "details": "Product development, Embedded firmware, Electronics, prototyping, Entrepreneurship, project management"
+  },
+  "Equitation": {
+    "id": "Equitation",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Horse ridding"
+  },
+  "aeronautics": {
+    "id": "aeronautics",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Aeronautics: Pilot (plane/helicopter), Drone"
+  },
+  "BoardGame": {
+    "id": "BoardGame",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Board Game"
+  },
+  "voyages": {
+    "id": "voyages",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Travelling"
+  },
+  "parachute": {
+    "id": "parachute",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Skydiving"
+  },
+  "plonge": {
+    "id": "plonge",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Scuba diving"
+  },
+  "Fr": {
+    "id": "Fr",
+    "title": "French:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "mother tongue"
+  },
+  "En": {
+    "id": "En",
+    "title": "English:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "fluent"
+  },
+  "Jp": {
+    "id": "Jp",
+    "title": "Japanese:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "conversional"
+  },
+  "Es": {
+    "id": "Es",
+    "title": "Spanish:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "basic Knowledge"
+  },
+  "CplHCa": {
+    "id": "CplHCa",
+    "title": "Canadian CPL(H)",
+    "date": "2016-2017",
+    "dateFull": "",
+    "place": "Helipsair",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "CplCa": {
+    "id": "CplCa",
+    "title": "Canadian CPL(A)",
+    "date": "2014-2015",
+    "dateFull": "",
+    "place": "Dorval Aviation",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "PplCa": {
+    "id": "PplCa",
+    "title": "Canadian PPL(A) (Conversion)",
+    "date": "2009-2010",
+    "dateFull": "",
+    "place": "Dorval Aviation",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "PplFr": {
+    "id": "PplFr",
+    "title": "French PPL(A)",
+    "date": "2000-2004",
+    "dateFull": "",
+    "place": "Air Services (2003)/ Aéroclub Calédonie Henri Martinet",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "UAV": {
+    "id": "UAV",
+    "title": "UAV Training",
+    "date": "2018",
+    "dateFull": "",
+    "place": "Exodrone",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "SepH": {
+    "id": "SepH",
+    "title": "SE sea",
+    "date": "2014",
+    "dateFull": "",
+    "place": "Dorval Aviation",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "Voltige": {
+    "id": "Voltige",
+    "title": "Aerobatic rating",
+    "date": "2007",
+    "dateFull": "",
+    "place": "Aéroclub du Béarn",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "Nuit": {
+    "id": "Nuit",
+    "title": "Night rating",
+    "date": "2007",
+    "dateFull": "",
+    "place": "Aéroclub du Béarn",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "SepT": {
+    "id": "SepT",
+    "title": "SE land",
+    "date": "2004",
+    "dateFull": "",
+    "place": "Air Services (2003)/ Aéroclub Calédonie Henri Martinet",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "HeureAvion": {
+    "id": "HeureAvion",
+    "title": "Fixed wing",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": []
+  },
+  "HeureHeli": {
+    "id": "HeureHeli",
+    "title": "Rotary wing",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": []
+  },
+  "HeureUAV": {
+    "id": "HeureUAV",
+    "title": "UAV",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": []
+  },
+  "Aero": {
+    "id": "Aero",
+    "title": "Design of a pilot assistant for aircraft making",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Project aiming the research phase for a pre-prototype for an embeddedsystem who avoids crash of aircraft model making.",
+    "bullets": [],
+    "details": "Spartan 6, Embedded Linux, Aeronautics"
+  },
+  "Uav": {
+    "id": "Uav",
+    "title": "Study for UAV system",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Requirement studies for an UAV who comply with aeronautics authorities",
+    "bullets": [],
+    "details": "Real time, Critical system"
+  },
+  "VoipOvh": {
+    "id": "VoipOvh",
+    "title": "Callback system design with OVH provider",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Two part project: server part implemented to have the possibility to share a line for instance, client part for using the advantage of Android system",
+    "bullets": [],
+    "details": "Android, PHP, SQL"
+  },
+  "Mp3": {
+    "id": "Mp3",
+    "title": "Design of MP3 player",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Design of MP3 player on Virtex 2 PRO hardware. This project uses MicroBlaze microprocessor",
+    "bullets": [],
+    "details": "Virtex 2 PRO, EDK, MicroBlaze (Language C), real time"
+  },
+  "Velo": {
+    "id": "Velo",
+    "title": "Design of a bicycle lighting system",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Ligh system front and rear for bike with turn and brake indicator",
+    "bullets": [],
+    "details": "Arduino, Led strip, Toughness (Hostile environement: IP67)"
+  },
+  "Credit": {
+    "id": "Credit",
+    "title": "Development of credit card number transfer system using QR CODE",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Two part project: server application generate the credit card number and encrypt it with a public key. Client applicaiton on Android read the QR CODE and decrypt data with the private key",
+    "bullets": [],
+    "details": "Android, PHP, SQL"
+  },
+  "Asip": {
+    "id": "Asip",
+    "title": "Design of embedded processor",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Project aiming the study if an ASIP having for target an algorithm of high dynamic range image processing (HDR)",
+    "bullets": [],
+    "details": "ASIP, Xtensa Tensilica"
+  },
+  "Von": {
+    "id": "Von",
+    "title": "Realization of Von Neumann machine",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Realization of necessary module by the architecture: memory module who save data and instruction; arithmetic logic unit module carry out data processing and control unit manage operation: FETCH instruction , DECODE it and EXECUTE it.",
+    "bullets": [],
+    "details": "VHDL"
+  },
+  "Tablette": {
+    "id": "Tablette",
+    "title": "Building of an home tablet",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Reuse of an old laptop lcd panel for user interface and single board computer",
+    "bullets": [],
+    "details": "Rasberry Pi, Android, Banana Pi, Touchscreen"
+  },
+  "Agl": {
+    "id": "Agl",
+    "title": "Workshop design program",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "School project implemented in order to apply knowledge study in lessons of design pattern.",
+    "bullets": [],
+    "details": "JAVA, XML, Design pattern"
+  },
+  "PolyEmb": {
+    "id": "PolyEmb",
+    "title": "M.Sc. in Computer Science – Embedded Systems",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Main courses:",
+    "bullets": [
+      "Embedded configurable processor (ASIP)",
+      "Real time system verification",
+      "Mobile computer system",
+      "Embedded system: design and verification"
+    ],
+    "details": ""
+  },
+  "EistiEmb": {
+    "id": "EistiEmb",
+    "title": "Engineer's diploma in computer sciences in complex systems engineering",
+    "date": "2004-2010",
+    "dateFull": "",
+    "place": "EISTI",
+    "description": "Main courses:",
+    "bullets": [
+      "Embedded system",
+      "Artificial intelligence",
+      "Low-level programming (C/system/Networking)"
+    ],
+    "details": ""
+  },
+  "ProgEmb": {
+    "id": "ProgEmb",
+    "title": "Language:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++, PHP, Python, Scheme, VHDL, Go"
+  },
+  "ProgSys": {
+    "id": "ProgSys",
+    "title": "System programming:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "IPC, concurrent computing (Multi-threading, Multi-processing), embedded programming, drivers"
+  },
+  "Emb": {
+    "id": "Emb",
+    "title": "Hardware",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FPGA, ARM, SBC (Rasberry PI, Orange PI...), Arduino, Gyroscope, Accelerometer"
+  },
+  "Protocol": {
+    "id": "Protocol",
+    "title": "Protocol:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Modbus, Zigbee, Bluetooth, I2C, SPI, SERIE"
+  },
+  "Linux": {
+    "id": "Linux",
+    "title": "Linux:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Bash, Docker, Kernel, Drivers , Virtualization"
+  },
+  "AnnexeE": {
+    "id": "AnnexeE",
+    "title": "Additional skill:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "SysAdmin, Devops, AI, WEB, Security"
+  },
+  "PolyAero": {
+    "id": "PolyAero",
+    "title": "Master's degree in computer sciences concentrate in avionics",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Main courses:",
+    "bullets": [
+      "Avionics",
+      "Avionics system integration",
+      "Avionics embedded computer sciences"
+    ],
+    "details": ""
+  },
+  "ProgAvio": {
+    "id": "ProgAvio",
+    "title": "Language:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++, Python, Scheme, JAVA, Go, Bash, PHP, .Net"
+  },
+  "AppliLocielAvio": {
+    "id": "AppliLocielAvio",
+    "title": "Software:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "DOORS, Clearcase, Scade, MATLAB, Simulink"
+  },
+  "HwAvio": {
+    "id": "HwAvio",
+    "title": "Hardware:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN"
+  },
+  "StandardsAvio": {
+    "id": "StandardsAvio",
+    "title": "Standard:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "DO178 B/C, DO254, UML, Design Patterns"
+  },
+  "AppliAvio": {
+    "id": "AppliAvio",
+    "title": "Aeronautics software:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FCC, TCAS, EGPWS, Weather Radar, PFD, SVS"
+  },
+  "Regulation": {
+    "id": "Regulation",
+    "title": "Regulation:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Transport Canada (RAC), DGAC"
+  },
+  "AnnexeAvio": {
+    "id": "AnnexeAvio",
+    "title": "Additional skill:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "SysAdmin, DevOps, IA, WEB, Security"
+  },
+  "FrAero": {
+    "id": "FrAero",
+    "title": "French VFR",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Level 6"
+  },
+  "EnAero": {
+    "id": "EnAero",
+    "title": "English VFR",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Level 4"
+  },
+  "PolyUAV": {
+    "id": "PolyUAV",
+    "title": "M.Sc. in Computer Science – Avionics / Embedded Systems",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Main courses:",
+    "bullets": [
+      "Avionics",
+      "Embedded system: design and verification",
+      "Avionics embedded computer sciences"
+    ],
+    "details": ""
+  },
+  "ProgUAV": {
+    "id": "ProgUAV",
+    "title": "Language:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++, PHP, Python, Scheme, VHDL, Go, JAVA, .Net"
+  },
+  "HwUAV": {
+    "id": "HwUAV",
+    "title": "Hardware:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN, SBC (Rasberry PI, Orange PI...), Arduino, Gyroscope, Accelerometer"
+  },
+  "Poly": {
+    "id": "Poly",
+    "title": "Master's degree in computer sciences",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Main courses:",
+    "bullets": [
+      "Embedded system",
+      "Networking",
+      "Programmation"
+    ],
+    "details": ""
+  },
+  "Eisti": {
+    "id": "Eisti",
+    "title": "Engineer's diploma in computer sciences",
+    "date": "2004-2010",
+    "dateFull": "",
+    "place": "EISTI",
+    "description": "Main courses:",
+    "bullets": [
+      "Software design",
+      "System information engineering",
+      "Project Management"
+    ],
+    "details": ""
+  },
+  "ProgIT": {
+    "id": "ProgIT",
+    "title": "Language:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++,  Python, Scheme, JAVA, Go, PHP, .Net"
+  },
+  "Admin": {
+    "id": "Admin",
+    "title": "System Administration :",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "BASH, Ansible, Apache, Postfix, Dovecot, Bind, OpenVPN"
+  },
+  "Devops": {
+    "id": "Devops",
+    "title": "Devops:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Containerization and orchestration (Docker/Kubernates ), Cloud computing(AWS, Azure...)"
+  },
+  "Outils": {
+    "id": "Outils",
+    "title": "Tools / method:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "UML, Design Pattern, IA(Prolog,Algorithme Génétiques, Reseaux de neurones...), BDD(MariaDB, Oracle..)"
+  },
+  "Annexe": {
+    "id": "Annexe",
+    "title": "Additional skill:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Aeronautics, Embedded, Security"
+  },
+  "Astro": {
+    "id": "Astro",
+    "title": "Développeur systèmes embarqués (stage de 4 months)",
+    "date": "2011",
+    "dateFull": "04/2011-08/2011",
+    "place": "Laboratoire d'Astrophysique de Bordeaux",
+    "description": "Creation of the software part for high speed analog-to-digital converter project",
+    "bullets": [],
+    "details": "Embedded system, ARM9, Cross-compilation"
+  },
+  "PolyStage": {
+    "id": "PolyStage",
+    "title": "Student-researcher in computer science (4 months internship)",
+    "date": "2010",
+    "dateFull": "04/2010-08/2010",
+    "place": "École Polytechnique de Montréal",
+    "description": "Study of different architecture with RESP-SIM",
+    "bullets": [],
+    "details": "Embedded system simulation for aerospace industry,\n    Cross-compilation,\n    SystemC"
+  },
+  "Sln": {
+    "id": "Sln",
+    "title": "Web application developer (2 months internship)",
+    "date": "2009",
+    "dateFull": "06/2009-07/2009",
+    "place": "Société Le Nickel (www.sln.nc) in New Caledonia",
+    "description": "Module design for GLPI",
+    "bullets": [],
+    "details": "Web development,\n    AJAX/HTML/PHP,\n    Module design"
+  },
+  "Aircalin": {
+    "id": "Aircalin",
+    "title": "Web developer (2 months internship)",
+    "date": "2008",
+    "dateFull": "06/2008-07/2008",
+    "place": "AIRCALIN (www.aircalin.com) in New Caledonia",
+    "description": "ERROR",
+    "bullets": [],
+    "details": "Web Development, HTML/PHP"
+  },
+  "PVTAU": {
+    "id": "PVTAU",
+    "title": "Backpackers jobs(WHV)",
+    "date": "2019",
+    "dateFull": "",
+    "place": "Australia",
+    "description": "",
+    "bullets": [
+      "Sale assistant",
+      "Computer Technician",
+      "Farm work"
+    ],
+    "details": ""
+  },
+  "Bibli": {
+    "id": "Bibli",
+    "title": "Software development for a library",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "School project implemented in order to apply knowledge study in lessons of JAVA, modeling and data base.",
+    "bullets": [],
+    "details": "JAVA, XML, UML"
+  },
+  "Marche": {
+    "id": "Marche",
+    "title": "Realization of a dealing room",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "School project implemented in order to apply knowledge study in lessons of network programming, database and JAVA",
+    "bullets": [],
+    "details": "JAVA, SQL, Network programming"
+  },
+  "Meteo": {
+    "id": "Meteo",
+    "title": "Building of an electronic weather station",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Realisation of an weather station with different sensors",
+    "bullets": [],
+    "details": "Ardruino, Wireless comunication, Electronics communication"
+  },
+  "Serveur": {
+    "id": "Serveur",
+    "title": "Server Administration",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Administration and setup of different web services(Web, Email...)",
+    "bullets": [],
+    "details": "Apache, Mysql, Postfix, OpenVpn, Debian..."
+  },
+  "USPA": {
+    "id": "USPA",
+    "title": "USPA / CSPA C licence",
+    "date": "2018",
+    "dateFull": "",
+    "place": "USPA COACH Rating",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "advanceUAV": {
+    "id": "advanceUAV",
+    "title": "Transport canada: Advanced operations",
+    "date": "2019",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  }
+}

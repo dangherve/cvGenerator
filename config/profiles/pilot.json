@@ -1,0 +1,133 @@
+{
+  "id": "pilot",
+  "label": {
+    "fr": "Pilote",
+    "en": "Pilot"
+  },
+  "languages": {
+    "fr": {
+      "title": "Pilote",
+      "summaryTitle": "PROFIL",
+      "summary": [],
+      "sections": [
+        {
+          "id": "licence",
+          "title": "LICENCE",
+          "type": "work",
+          "items": [
+            "CplHCa",
+            "CplCa",
+            "PplCa",
+            "PplFr",
+            "UAV"
+          ]
+        },
+        {
+          "id": "qualification_1",
+          "title": "QUALIFICATION",
+          "type": "work",
+          "items": [
+            "SepH",
+            "Voltige",
+            "Nuit",
+            "SepT"
+          ]
+        },
+        {
+          "id": "diplome_2",
+          "title": "DIPLÔMES",
+          "type": "work",
+          "items": [
+            "PolyAero",
+            "EistiEmb"
+          ]
+        },
+        {
+          "id": "hdv_3",
+          "title": "HEURE DE VOL",
+          "type": "flight",
+          "items": [
+            "HeureAvion",
+            "HeureHeli",
+            "HeureUAV"
+          ]
+        },
+        {
+          "id": "langue_4",
+          "title": "COMPÉTENCES LINGUISTIQUES",
+          "type": "two_columns",
+          "items": [
+            "Fr",
+            "En",
+            "Jp",
+            "Es",
+            "FrAero",
+            "EnAero"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Pilot",
+      "summaryTitle": "PERSONNAL SUMMARY",
+      "summary": [],
+      "sections": [
+        {
+          "id": "licence",
+          "title": "LICENCE",
+          "type": "work",
+          "items": [
+            "CplHCa",
+            "CplCa",
+            "PplCa",
+            "PplFr",
+            "UAV"
+          ]
+        },
+        {
+          "id": "qualification_1",
+          "title": "QUALIFICATION",
+          "type": "work",
+          "items": [
+            "SepH",
+            "Voltige",
+            "Nuit",
+            "SepT"
+          ]
+        },
+        {
+          "id": "diplome_2",
+          "title": "EDUCATION",
+          "type": "work",
+          "items": [
+            "PolyAero",
+            "EistiEmb"
+          ]
+        },
+        {
+          "id": "hdv_3",
+          "title": "FLIGHT TIME",
+          "type": "flight",
+          "items": [
+            "HeureAvion",
+            "HeureHeli",
+            "HeureUAV"
+          ]
+        },
+        {
+          "id": "langue_4",
+          "title": "LANGUAGES",
+          "type": "two_columns",
+          "items": [
+            "Fr",
+            "En",
+            "Jp",
+            "Es",
+            "FrAero",
+            "EnAero"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "standard",
+  "label": {
+    "fr": "CV standard",
+    "en": "Standard CV"
+  },
+  "languages": {
+    "fr": {
+      "title": "",
+      "summaryTitle": "PROFIL",
+      "summary": [],
+      "sections": [
+        {
+          "id": "emploi",
+          "title": "EXPÉRIENCES PROFESSIONNELLES",
+          "type": "work",
+          "items": [
+            "Opal",
+            "Omni",
+            "Nova",
+            "Dev",
+            "AdminSys",
+            "EntrepriseVelo",
+            "Cae",
+            "Cel",
+            "Cmc",
+            "Thales"
+          ]
+        },
+        {
+          "id": "diplome_1",
+          "title": "DIPLÔMES",
+          "type": "work",
+          "items": [
+            "Poly",
+            "Eisti"
+          ]
+        },
+        {
+          "id": "langue_2",
+          "title": "COMPÉTENCES LINGUISTIQUES",
+          "type": "two_columns",
+          "items": [
+            "Fr",
+            "En",
+            "Jp",
+            "Es"
+          ]
+        },
+        {
+          "id": "loisir_3",
+          "title": "CENTRE D'INTÉRÊTS",
+          "type": "two_columns",
+          "items": [
+            "Equitation",
+            "aeronautics",
+            "BoardGame",
+            "voyages",
+            "parachute",
+            "plonge"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "",
+      "summaryTitle": "PERSONNAL SUMMARY",
+      "summary": [],
+      "sections": [
+        {
+          "id": "emploi",
+          "title": "WORK EXPERIENCE",
+          "type": "work",
+          "items": [
+            "Opal",
+            "Omni",
+            "Nova",
+            "Dev",
+            "AdminSys",
+            "EntrepriseVelo",
+            "Cae",
+            "Cel",
+            "Cmc",
+            "Thales"
+          ]
+        },
+        {
+          "id": "diplome_1",
+          "title": "EDUCATION",
+          "type": "work",
+          "items": [
+            "Poly",
+            "Eisti"
+          ]
+        },
+        {
+          "id": "langue_2",
+          "title": "LANGUAGES",
+          "type": "two_columns",
+          "items": [
+            "Fr",
+            "En",
+            "Jp",
+            "Es"
+          ]
+        },
+        {
+          "id": "loisir_3",
+          "title": "HOBBIES",
+          "type": "two_columns",
+          "items": [
+            "Equitation",
+            "aeronautics",
+            "BoardGame",
+            "voyages",
+            "parachute",
+            "plonge"
+          ]
+        }
+      ]
+    }
+  }
+}

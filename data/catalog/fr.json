@@ -1,0 +1,950 @@
+{
+  "TA2": {
+    "id": "TA2",
+    "title": "Développeur logiciel / Ingénieur",
+    "date": "2024-2026",
+    "dateFull": "",
+    "place": "Travailleur Autonome",
+    "description": "Développement de projets logiciels, embarqués et électroniques, ainsi que réalisation de mandats et de projets personnels dans les domaines du logiciel, des systèmes embarqués et de l'infrastructure informatique.",
+    "bullets": [],
+    "details": ""
+  },
+  "Opal": {
+    "id": "Opal",
+    "title": "Développeur Logiciel DRIVERS",
+    "date": "2023-2024",
+    "dateFull": "09/2023-09/2024",
+    "place": "Opal-rt",
+    "description": "Participation au développement d'un simulateur temps réel basé sur une architecture PC/FPGA, fonctionnant sous Windows et Linux",
+    "bullets": [
+      "Développement et maintenance de pilotes et interfaces de communication, notamment Modbus et CAN",
+      "Analyse des interfaces entre les différents composants logiciels et matériels du système",
+      "Participation à l'évolution et à l'amélioration des outils logiciels associés au simulateur",
+      "Développement et maintenance de composants logiciels en C/C++",
+      "Participation à l'amélioration de la documentation technique",
+      "Analyse et débogage de problèmes dans un environnement combinant logiciel, matériel, FPGA et communications réseau/bus",
+      "Travail dans un contexte de systèmes temps réel et d'interaction entre logiciels et matériel nécessitant rigueur, traçabilité et compréhension de l'architecture globale"
+    ],
+    "details": "C/C++, temps réel, Linux, Windows, FPGA, Modbus, CAN."
+  },
+  "Omni": {
+    "id": "Omni",
+    "title": "Devops",
+    "date": "2020-2022",
+    "dateFull": "11/2020-12/2022",
+    "place": "Omnirobotic",
+    "description": "Participation à la conception et à l'administration de l'infrastructure DevOps nécessaire au développement de systèmes robotiques",
+    "bullets": [
+      "Conception et maintenance de pipelines CI/CD basés sur Drone CI et Docker",
+      "Développement d'un système permettant aux développeurs de déployer à la demande des environnements de développement proches de la production",
+      "Développement d'outils et de scripts d'automatisation en Python et Bash",
+      "Gestion de systèmes Linux et de services interconnectés dans un environnement robotique",
+      "Analyse et résolution de problèmes liés aux environnements de développement, de déploiement et d'exécution"
+    ],
+    "details": "Terraform, Docker, Drone CI, AWS, Python, Bash, Linux."
+  },
+  "Nova": {
+    "id": "Nova",
+    "title": "Devops",
+    "date": "2019-2020",
+    "dateFull": "09/2019-09/2020",
+    "place": "Novaquark",
+    "description": "Participation à la conception et à la gestion de l'infrastructure cloud d'un jeu vidéo client/serveur reposant sur plusieurs technologies, notamment Go, Python et C++:",
+    "bullets": [
+      "Développement et maintenance des scripts d'automatisation et de déploiement avec Ansible",
+      "Participation à la mise en place d'environnements de développement à la demande dans le cloud",
+      "Automatisation du provisionnement d'infrastructures AWS EC2, VPS et RDS avec Terraform",
+      "Développement d'outils et de scripts d'administration en Python",
+      "Analyse des interactions entre les différents composants d'une architecture distribuée",
+      "Collaboration avec les équipes de développement afin d'améliorer la fiabilité et la maîtrise des environnements de déploiement."
+    ],
+    "details": "Ansible, Terraform, AWS, Linux, Python, C++, Go"
+  },
+  "TA": {
+    "id": "TA",
+    "title": "Développeur logiciel / Ingénieur",
+    "date": "2018-2019",
+    "dateFull": "06/2016-11/2017",
+    "place": "Travailleur Autonome",
+    "description": "Développement de projets logiciels, embarqués et électroniques.",
+    "bullets": [],
+    "details": ""
+  },
+  "Cae": {
+    "id": "Cae",
+    "title": "Associé Technique Simulation de Véhicule",
+    "date": "2016-2017",
+    "dateFull": "06/2016-11/2017",
+    "place": "Consultant chez CAE à Montréal",
+    "description": "Participation au développement de simulateurs de vol pour différents programmes aéronautiques, notamment C Series et Embraer 145",
+    "bullets": [
+      "Développement de systèmes logiciels destinés à la simulation de systèmes aéronautiques",
+      "Développement de systèmes de contrôle du trafic aérien (ATC), TCAS, EGPWS/TAWS et radar météorologique.",
+      "Participation à la conception de différents types de dispositifs de simulation : simulateurs de vol, dispositifs d'entraînement au vol et dispositifs intégrés d'entraînement aux procédures.",
+      "Intégration et validation de systèmes dans un environnement temps réel"
+    ],
+    "details": "C++, temps réel, simulation, avionique, ATC, TCAS, TAWS, WXR."
+  },
+  "Cel": {
+    "id": "Cel",
+    "title": "Ingénieur Logiciel",
+    "date": "2015-2016",
+    "dateFull": "02/2015-04/2016",
+    "place": "CEL Aerospace à Longueuil",
+    "description": "Développement et maintenance d'un banc d'essai destiné aux moteurs d'aéronefs",
+    "bullets": [
+      "Intégration de nouveaux moteurs à la solution existante",
+      "Développement et amélioration de pilotes logiciels",
+      "Élaboration et exécution de plans de test",
+      "Rédaction de documentation et de rapports de test",
+      "Développement dans un environnement embarqué temps réel"
+    ],
+    "details": "C, VB.NET, QNX."
+  },
+  "Cmc": {
+    "id": "Cmc",
+    "title": "Programmeur C++",
+    "date": "2014",
+    "dateFull": "08/2014-10/2014",
+    "place": "Consultant chez CMC Electronics/Esterline à Montréal",
+    "description": "Participation au développement de systèmes de vision synthétique destinés à l'avionique",
+    "bullets": [
+      "Analyse et rédaction de spécifications système",
+      "Développement de fonctionnalités en C++",
+      "Conception et exécution de tests unitaires LLT et HLT",
+      "Travail dans un environnement de développement conforme aux exigences de certification aéronautique"
+    ],
+    "details": "PFD, SVS, DO-178B niveau B/C, C++."
+  },
+  "Thales": {
+    "id": "Thales",
+    "title": "Développeur logiciel",
+    "date": "2012-2014",
+    "dateFull": "12/2012-08/2014",
+    "place": "Thales Canada division Aéronautique",
+    "description": "Participation au développement de logiciels pour des ordinateurs de bord destinés à des applications aéronautiques",
+    "bullets": [
+      "Analyse, rédaction et revue de documents de conception et de spécifications",
+      "Conception et développement de composants logiciels à partir de spécifications détaillées",
+      "Développement dans un environnement soumis aux exigences de certification DO-178B",
+      "Élaboration et exécution de tests unitaires LLT et HLT",
+      "Collaboration avec les équipes de développement et de vérification"
+    ],
+    "details": "SCADE, TCL, DO-178B niveau A/D, systèmes embarqués, avionique"
+  },
+  "Stages": {
+    "id": "Stages",
+    "title": "Multiples stages",
+    "date": "2008-2011",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [
+      "Aircalin: Développement d'un outil permettant la gestion du personnel de maintenance (2 mois)",
+      "Société Le Nickel: Conception d'un module pour GLPI(2 mois) 2009",
+      "École Polytechnique de Montréal: Étude de différentes architectures à l'aide de RESP-SIM (4 mois)",
+      "Laboratoire d'Astrophysique de Bordeaux: Création de la partie logicielle pour un projet de convertisseur analogique/numérique haute vitesse (4 mois)"
+    ],
+    "details": ""
+  },
+  "Dev": {
+    "id": "Dev",
+    "title": "Développeur logiciel / Ingénieur systèmes",
+    "date": "2009-2026",
+    "dateFull": "",
+    "place": "Travailleur Autonome",
+    "description": "Réalisation de projets logiciels, embarqués et électroniques, avec une attention particulière portée à l'intégration matériel/logiciel, aux interfaces entre systèmes et à la fiabilité des solutions développées",
+    "bullets": [
+      "Développement d'adaptations de jeux de société pour la plateforme Board Game Arena, notamment SHOKOBA et VIZIA",
+      "Participation à différents projets open-source, permettant d'analyser et d'intégrer du code et des composants logiciels existants",
+      "Conception et développement de prototypes électroniques et de systèmes embarqués et interconnectés à base de microcontrôleurs et d'ordinateurs monocartes",
+      "Développement de logiciels et firmware en C/C++ et Python",
+      "Développement de solutions sous Linux embarqué, Raspberry Pi et Arduino",
+      "Développement d'applications et d'interfaces Web en PHP, JavaScript et HTML",
+      "Intégration de matériel, logiciels et systèmes pour réaliser des prototypes fonctionnels",
+      "Analyse des architectures matérielles et logicielles ainsi que des interfaces de communication entre composants",
+      "Mise en œuvre et expérimentation de communications réseau et bus de communication",
+      "Rédaction de documentation technique et analyse de problèmes lors des phases d'intégration et de débogage"
+    ],
+    "details": "C/C++, Python, Linux embarqué, Raspberry Pi, Arduino, Android, réseaux, PHP, JavaScript, HTML"
+  },
+  "AdminSys": {
+    "id": "AdminSys",
+    "title": "Administrateur système",
+    "date": "2009-2026",
+    "dateFull": "",
+    "place": "Travailleur Autonome",
+    "description": "Conception, déploiement et administration d'une infrastructure informatique multi-systèmes composée d'une dizaine de postes et de plusieurs services réseau",
+    "bullets": [
+      "Déploiement et administration de services Linux : DNS, Web, messagerie, VPN et bases de données",
+      "Configuration et maintenance de services exposés sur Internet",
+      "Mise en place de VPN et de mécanismes de contrôle d'accès pour sécuriser les communications",
+      "Surveillance des services et analyse des incidents afin d'assurer leur disponibilité",
+      "Automatisation des tâches d'administration à l'aide de Ansible, Bash et Python",
+      "Gestion de serveurs physiques, virtuels et d'environnements infonuagiques",
+      "Analyse des interactions entre services, réseaux et systèmes afin de diagnostiquer les problèmes",
+      "Maintien et évolution d'une infrastructure composée de systèmes interconnectés",
+      "Mise en place de solutions de sauvegarde, de supervision et d'automatisation"
+    ],
+    "details": "Linux, Ansible, Bash, Python, Apache, Postfix, BIND, OpenVPN, Docker, réseaux, Cloud"
+  },
+  "EntrepriseVelo": {
+    "id": "EntrepriseVelo",
+    "title": "Développement de produit",
+    "date": "2018-2026",
+    "dateFull": "",
+    "place": "Travailleur Autonome",
+    "description": "Développement d'un projet de système d'éclairage intelligent pour vélo, de la conception initiale jusqu'au développement du prototype",
+    "bullets": [
+      "Rédaction du plan d'affaires et définition du produit",
+      "Recherche de financement et préparation d'une campagne de sociofinancement",
+      "Recherche et sélection de partenaires pour la conception électronique et industrielle",
+      "Développement du firmware embarqué",
+      "Coordination des aspects techniques avec différents fournisseurs et partenaires",
+      "Expérimentation, prototypage et validation des différentes solutions techniques",
+      "Analyse des contraintes matérielles et logicielles du système",
+      "Définition de l'architecture technique du produit",
+      "Intégration de composants électroniques et logiciels"
+    ],
+    "details": "développement produit, firmware embarqué, électronique, prototypage, entrepreneuriat, gestion de projet."
+  },
+  "Equitation": {
+    "id": "Equitation",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Équitation"
+  },
+  "aeronautics": {
+    "id": "aeronautics",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Aéronautique: pilote (avion et Hélicoptère), Drone"
+  },
+  "BoardGame": {
+    "id": "BoardGame",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Jeux de sociétés"
+  },
+  "voyages": {
+    "id": "voyages",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Voyages"
+  },
+  "parachute": {
+    "id": "parachute",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Parachutisme"
+  },
+  "plonge": {
+    "id": "plonge",
+    "title": "",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Plongée sous-marine"
+  },
+  "Fr": {
+    "id": "Fr",
+    "title": "Français:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "langue maternelle"
+  },
+  "En": {
+    "id": "En",
+    "title": "Anglais:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "courant"
+  },
+  "Jp": {
+    "id": "Jp",
+    "title": "Japonais:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "niveau lycée"
+  },
+  "Es": {
+    "id": "Es",
+    "title": "Espagnol:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "notions"
+  },
+  "CplHCa": {
+    "id": "CplHCa",
+    "title": "CPL(H) Canadienne",
+    "date": "2016",
+    "dateFull": "",
+    "place": "Helipsair",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "CplCa": {
+    "id": "CplCa",
+    "title": "CPL(A) Canadienne",
+    "date": "2014-2015",
+    "dateFull": "",
+    "place": "Dorval Aviation",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "PplCa": {
+    "id": "PplCa",
+    "title": "PPL(A) Canadienne (Conversion)",
+    "date": "2009-2010",
+    "dateFull": "",
+    "place": "Dorval Aviation",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "PplFr": {
+    "id": "PplFr",
+    "title": "PPL(A) Française",
+    "date": "2000-2004",
+    "dateFull": "",
+    "place": "Air Services (2003)/ Aéroclub Calédonie Henri Martinet",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "UAV": {
+    "id": "UAV",
+    "title": "Formation UAV",
+    "date": "2018",
+    "dateFull": "",
+    "place": "Exodrone",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "SepH": {
+    "id": "SepH",
+    "title": "SEP hydravion",
+    "date": "2014",
+    "dateFull": "",
+    "place": "Dorval Aviation",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "Voltige": {
+    "id": "Voltige",
+    "title": "Qualification pratique de la voltige élémentaire",
+    "date": "2007",
+    "dateFull": "",
+    "place": "Aéroclub du Béarn",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "Nuit": {
+    "id": "Nuit",
+    "title": "Qualification vol de nuit",
+    "date": "2007",
+    "dateFull": "",
+    "place": "Aéroclub du Béarn",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "SepT": {
+    "id": "SepT",
+    "title": "SEP terrestre",
+    "date": "2004",
+    "dateFull": "",
+    "place": "Air Services (2003)/ Aéroclub Calédonie Henri Martinet",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "HeureAvion": {
+    "id": "HeureAvion",
+    "title": "Avion",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": []
+  },
+  "HeureHeli": {
+    "id": "HeureHeli",
+    "title": "Helicoptère",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": []
+  },
+  "HeureUAV": {
+    "id": "HeureUAV",
+    "title": "Drone",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": []
+  },
+  "Aero": {
+    "id": "Aero",
+    "title": "Conception d'un assistant de pilotage pour aéromodèle",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Projet visant une recherche pré-prototype pour un système destiné à éviter un écrasement d'un modèle réduit d'avion",
+    "bullets": [],
+    "details": "Spartan 6, Linux embarqué, Aéronautique, Temps réel"
+  },
+  "Uav": {
+    "id": "Uav",
+    "title": "Etude pour un système d'aeronef sans pilote",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Etude des requis pour avoir un UAV répondant au requis des autorité aéronautiques",
+    "bullets": [],
+    "details": "Temps réel, Système critique"
+  },
+  "VoipOvh": {
+    "id": "VoipOvh",
+    "title": "Développement d'un système de rappel utilisant le fournisseur OVH",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Application cliente sous android afin d'utiliser les capacités du système, partie serveur pour gérer le lien avec OVH et différentes fonctionnalités comme la mutualisation des lignes",
+    "bullets": [],
+    "details": "Android, PHP, SQL"
+  },
+  "Mp3": {
+    "id": "Mp3",
+    "title": "Réalisation d'un lecteur MP3",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Conception d'un lecteur MP3 sur une plateforme Virtex 2 PRO. Le projet est basé sur une architecture MicroBlaze.",
+    "bullets": [],
+    "details": "Virtex 2 PRO, EDK, MicroBlaze (Langage C), Temps réel"
+  },
+  "Velo": {
+    "id": "Velo",
+    "title": "Conception d'un système d'éclairage de vélo",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Système d'éclairage avant et arrière pour vélo avec gestion de clignotant et de freinage",
+    "bullets": [],
+    "details": "Arduino, Ruban de led, Durabilité (environment hostile: IP67)"
+  },
+  "Credit": {
+    "id": "Credit",
+    "title": "Développement d'un système de transmission de numéro de carte de crédit en utilisant les codes barres 2D",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Application serveur générant un numéro de carte de crédit et le chiffrant grâce à une clé publique. Application cliente sous android décodant le code barre 2D et déchiffrant les données décodées grâce à la clé privée.",
+    "bullets": [],
+    "details": "Android, PHP, SQL"
+  },
+  "Asip": {
+    "id": "Asip",
+    "title": "Conception d'un processeur embarqué sur mesure",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Projet visant l'étude d'un processeur configurable (ASIP) ayant pour cible un algorithme de traitement d'images à grande gamme dynamique (HDR).",
+    "bullets": [],
+    "details": "ASIP, Xtensa Tensilica"
+  },
+  "Von": {
+    "id": "Von",
+    "title": "Réalisation d'une machine de Von Neumann",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Réalisation des modules nécessaires à l'architecture: le module mémoire enregistre les données ainsi que les instructions; le module arithmétique et logique effectue le traitement des instructions; et le module de contrôle gère le fonctionnement des instructions: récupération (FETCH), décodage (DECODE) et exécution (EXECUTE).",
+    "bullets": [],
+    "details": "VHDL"
+  },
+  "Tablette": {
+    "id": "Tablette",
+    "title": "Construction d'une tablette maison",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Utilisation d'une dalle tactile avec un écran d'ordinateur portable récupéré pour la partie interface et d'un ordinateur monocarte",
+    "bullets": [],
+    "details": "Raspberry Pi, Android, Banana Pi, Linux Embarqué , Écran tactile"
+  },
+  "Agl": {
+    "id": "Agl",
+    "title": "Développement d'un atelier de génie logiciel",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Projet scolaire mis en œuvre afin d'appliquer les connaissances sur les patrons de conception.",
+    "bullets": [],
+    "details": "JAVA, XML, Patrons de conception (Design pattern)"
+  },
+  "PolyEmb": {
+    "id": "PolyEmb",
+    "title": "Maîtrise en génie informatique orientée systèmes embarqués",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Principaux cours suivis:",
+    "bullets": [
+      "Processeurs embarqués configurables",
+      "Vérification des systèmes temps réel",
+      "Systèmes informatiques mobiles",
+      "Systèmes embarqués: conception et vérification"
+    ],
+    "details": ""
+  },
+  "EistiEmb": {
+    "id": "EistiEmb",
+    "title": "Diplôme d'ingénieur en génie informatique en ingénierie des systèmes complexes",
+    "date": "2004-2010",
+    "dateFull": "",
+    "place": "EISTI",
+    "description": "Principaux cours suivis:",
+    "bullets": [
+      "Systèmes embarqués",
+      "Intelligence artificielle",
+      "Programmation bas niveau (C/systèmes/réseautique)"
+    ],
+    "details": ""
+  },
+  "ProgEmb": {
+    "id": "ProgEmb",
+    "title": "Langages:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++, PHP, Python, Scheme, VHDL, Go"
+  },
+  "ProgSys": {
+    "id": "ProgSys",
+    "title": "Programmation système:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "IPC, programmation concurrente (Multi-threading, Multi-processing), programmation embarquée, pilotes"
+  },
+  "Emb": {
+    "id": "Emb",
+    "title": "Matériel/Hardware",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FPGA, ARM, Ordinateur monocarte (Raspberry Pi, Orange PI...), Arduino, Gyroscope, Accéléromètre"
+  },
+  "Protocol": {
+    "id": "Protocol",
+    "title": "Protocoles:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Modbus, Zigbee, Bluetooth, I2C, SPI, SERIE"
+  },
+  "Linux": {
+    "id": "Linux",
+    "title": "Linux:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Bash, Docker, Kernel, pilotes logiciels , Virtualisation"
+  },
+  "AnnexeE": {
+    "id": "AnnexeE",
+    "title": "Compétences additionnelles:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Administration systèmes, Devops, intelligence artificielle, WEB, Sécurité"
+  },
+  "PolyAero": {
+    "id": "PolyAero",
+    "title": "Maîtrise en génie informatique orientée avionique",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Principaux cours suivis:",
+    "bullets": [
+      "Avionique",
+      "Intégration des systèmes avioniques",
+      "Informatique embarquée de l'avionique"
+    ],
+    "details": ""
+  },
+  "ProgAvio": {
+    "id": "ProgAvio",
+    "title": "Langages:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++, Python, Scheme, JAVA, Go, Bash, PHP, .Net"
+  },
+  "AppliLocielAvio": {
+    "id": "AppliLocielAvio",
+    "title": "Application Logiciel:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "DOORS, Clearcase, Scade, MATLAB, Simulink"
+  },
+  "HwAvio": {
+    "id": "HwAvio",
+    "title": "Hardware:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN"
+  },
+  "StandardsAvio": {
+    "id": "StandardsAvio",
+    "title": "Normes et standards:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "DO178 B/C, DO254, UML, Design Patterns"
+  },
+  "AppliAvio": {
+    "id": "AppliAvio",
+    "title": "Applications aéronautiques:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FCC, TCAS, EGPWS, Radar météorologique, PFD, SVS"
+  },
+  "Regulation": {
+    "id": "Regulation",
+    "title": "Régulation:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Transport Canada (RAC), DGAC"
+  },
+  "AnnexeAvio": {
+    "id": "AnnexeAvio",
+    "title": "Compétences additionnelles:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Administration systèmes, DevOps, intelligence artificielle, WEB, Sécurité"
+  },
+  "FrAero": {
+    "id": "FrAero",
+    "title": "Français VFR",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Niveau 6"
+  },
+  "EnAero": {
+    "id": "EnAero",
+    "title": "Anglais VFR",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Niveau 4"
+  },
+  "PolyUAV": {
+    "id": "PolyUAV",
+    "title": "Maîtrise informatique (avionique et systèmes embarqués)",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Principaux cours suivis:",
+    "bullets": [
+      "Avionique",
+      "Systèmes embarqués: conception et vérification",
+      "Informatique embarquée de l'avionique"
+    ],
+    "details": ""
+  },
+  "ProgUAV": {
+    "id": "ProgUAV",
+    "title": "Langages:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++, PHP, Python, Scheme, VHDL, Go, JAVA, .Net"
+  },
+  "HwUAV": {
+    "id": "HwUAV",
+    "title": "Hardware:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "FPGA, ARM, JTAG, A429, AFDX, CAN, Ordinateur monocarte (Raspberry Pi, Orange PI...), Arduino, Gyroscope, Accéleromètre"
+  },
+  "Poly": {
+    "id": "Poly",
+    "title": "Maîtrise en génie informatique",
+    "date": "2011-2012",
+    "dateFull": "",
+    "place": "École Polytechnique de Montréal",
+    "description": "Principaux cours suivis:",
+    "bullets": [
+      "Systèmes embarqués",
+      "Réseautique",
+      "Programmation"
+    ],
+    "details": ""
+  },
+  "Eisti": {
+    "id": "Eisti",
+    "title": "Diplôme d'ingénieur en génie informatique",
+    "date": "2004-2010",
+    "dateFull": "",
+    "place": "EISTI",
+    "description": "Principaux cours suivis:",
+    "bullets": [
+      "Conception logiciel",
+      "Ingénierie des systèmes d'information",
+      "Réalisation de projets"
+    ],
+    "details": ""
+  },
+  "ProgIT": {
+    "id": "ProgIT",
+    "title": "Langages:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "C, C++,  Python, Scheme, JAVA, Go, PHP, .Net"
+  },
+  "Admin": {
+    "id": "Admin",
+    "title": "Administration systèmes :",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "BASH, Ansible, Apache, Postfix, Dovecot, Bind, OpenVPN"
+  },
+  "Devops": {
+    "id": "Devops",
+    "title": "Devops:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Conteneurisation et orchestration (Docker/Kubernates ), Cloud computing(AWS, Azure...)"
+  },
+  "Outils": {
+    "id": "Outils",
+    "title": "Outils / Méthodes:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "UML, Design Pattern, IA(Prolog,Algorithme Génétiques, Reseaux de neurones...), BDD(MariaDB, Oracle..)"
+  },
+  "Annexe": {
+    "id": "Annexe",
+    "title": "Compétences additionnelles:",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": "Aeronautique, Embarqué, Sécurité"
+  },
+  "Astro": {
+    "id": "Astro",
+    "title": "Développeur systèmes embarqués (stage de 4 mois)",
+    "date": "2011",
+    "dateFull": "04/2011-08/2011",
+    "place": "Laboratoire d'Astrophysique de Bordeaux",
+    "description": "Création de la partie logicielle pour un projet de convertisseur analogique/numérique haute vitesse",
+    "bullets": [],
+    "details": "Développement embarqué, ARM9, Cross-compilation, Temps réel"
+  },
+  "PolyStage": {
+    "id": "PolyStage",
+    "title": "Étudiant-chercheur en génie informatique (stage de 4 mois)",
+    "date": "2010",
+    "dateFull": "04/2010-08/2010",
+    "place": "École Polytechnique de Montréal",
+    "description": "Étude de différentes architectures à l'aide de RESP-SIM",
+    "bullets": [],
+    "details": "Simulation de systèmes embarqués à usage aérospatiale,\n    Cross-compilation,\n    SystemC"
+  },
+  "Sln": {
+    "id": "Sln",
+    "title": "Développeur application internet (stage de 2 mois)",
+    "date": "2009",
+    "dateFull": "06/2009-07/2009",
+    "place": "Société Le Nickel en Nouvelle Calédonie",
+    "description": "Conception d'un module pour GLPI",
+    "bullets": [],
+    "details": "Développement Web,\n     AJAX/HTML/PHP,\n     Conception de module"
+  },
+  "Aircalin": {
+    "id": "Aircalin",
+    "title": "Développeur internet (stage 2 mois)",
+    "date": "2008",
+    "dateFull": "06/2008-07/2008",
+    "place": "AIRCALIN (www.aircalin.com) en Nouvelle Calédonie",
+    "description": "Développement d'un outil permettant la gestion du personnel de maintenance",
+    "bullets": [],
+    "details": "Développement Web, HTML/PHP"
+  },
+  "PVTAU": {
+    "id": "PVTAU",
+    "title": "Emplois occasionels(PVT)",
+    "date": "2019",
+    "dateFull": "",
+    "place": "Australie",
+    "description": "",
+    "bullets": [
+      "Vendeur",
+      "Technicien informatique",
+      "Travaux de ferme"
+    ],
+    "details": ""
+  },
+  "Bibli": {
+    "id": "Bibli",
+    "title": "Conception du logiciel d'une bibliothèque",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Projet scolaire mis en œuvre afin d'appliquer les connaissances étudiées en cours en modélisation, en base de données et en java.",
+    "bullets": [],
+    "details": "JAVA, XML, UML"
+  },
+  "Marche": {
+    "id": "Marche",
+    "title": "Réalisation d'un logiciel pour équiper une salle de marché",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Projet scolaire mis en œuvre afin d'appliquer les connaissances apprises en cours de programmation réseau, de base de données et de java.",
+    "bullets": [],
+    "details": "JAVA, SQL, programmation réseau"
+  },
+  "Meteo": {
+    "id": "Meteo",
+    "title": "Conception d'une station météo",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Réalisation d'une station météo avec différents capteurs",
+    "bullets": [],
+    "details": "Ardruino, Communication sans fil, Communication électronique"
+  },
+  "Serveur": {
+    "id": "Serveur",
+    "title": "Gestion de serveurs",
+    "date": "",
+    "dateFull": "",
+    "place": "",
+    "description": "Administration et mise en place de divers service (Web, Email...)",
+    "bullets": [],
+    "details": "Apache, Bind, Mysql, Postfix, OpenVpn, Debian..."
+  },
+  "USPA": {
+    "id": "USPA",
+    "title": "USPA / CSPA C licence",
+    "date": "2018",
+    "dateFull": "",
+    "place": "USPA COACH Rating",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  },
+  "advanceUAV": {
+    "id": "advanceUAV",
+    "title": "Transport canada: Opérations avancées",
+    "date": "2019",
+    "dateFull": "",
+    "place": "",
+    "description": "",
+    "bullets": [],
+    "details": ""
+  }
+}

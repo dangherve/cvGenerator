@@ -249,19 +249,24 @@ Test de stockage (PHP CLI et PDO SQLite nécessaires) :
 php -d zend.assertions=1 -d assert.exception=1 tests/applications_test.php
 ```
 
-## Restauration du CV original et source unique pour le site
+## Catalogues historiques versionnés — source unique
 
-Les données originales de l'ancien site (cv_fr4.php, cv_en4.php, config_cv2.php) ont été converties hors des dépôts GitHub en un paquet privé.
-Le paquet contient deux catalogues : data/catalog/fr.json et data/catalog/en.json (84 fiches par langue), plus les six profils config/profiles/*.json.
+Les données professionnelles originales de `site.zip` (84 entrées FR et 84 EN) ainsi que les six profils sont désormais **commitées dans ce dépôt** sur `chatgpt` :
 
-Sauvegarder les catalogues/profils locaux avant extraction. Installer ces fichiers uniquement dans le répertoire privé cvGenerator, jamais dans le DocumentRoot public. Ils sont ignorés par Git.
+- `data/catalog/fr.json` et `data/catalog/en.json` : expériences, dates, descriptions, compétences, diplômes et projets.
+- `config/profiles/{standard,devops,embedded,avionics,pilot,uav}.json` : présentation/ordre des rubriques selon la spécialisation.
 
-Vérifier l'installation avec :
+**Modifier l'information à un seul endroit :** les deux catalogues JSON de ce dépôt. Le générateur produit les CV complets, et le portfolio `dangherve/website` lit ces mêmes fichiers pour afficher une version abrégée des expériences, tags et projets correspondants. Ne pas dupliquer les entrées historiques dans `website/data/fr.php` et `website/data/en.php`.
 
-    php bin/check-catalog.php
+Les modifications faites directement sur les JSON peuvent être commitées et déployées normalement. La page d'administration `website/admin/cv-catalog.php` édite aussi ces fichiers sur le serveur, mais ses modifications restent locales jusqu'à leur commit/synchronisation Git. Les variantes de candidature et leurs réécritures IA restent séparées des données source.
 
-Les données personnelles d'identité et de contact restent dans config/local.php. Les anciennes coordonnées ne sont pas recopiées automatiquement car elles peuvent être obsolètes.
-La feuille ODS de vol n'était pas dans l'archive : aucune heure de vol n'a été inventée.
+Vérification des références du catalogue :
 
-Source unique : modifier expériences, dates, compétences et projets historiques uniquement dans les deux catalogues privés cvGenerator. Les CV PDF utilisent les fiches complètes ; le portfolio website lit ces mêmes fiches et n'en affiche qu'une version résumée.
-Le site conserve séparément ses textes marketing, médias, projets sans équivalent CV et heures de vol ODS.
+```bash
+php bin/check-catalog.php
+php tests/smoke.php
+```
+
+Le fichier `config/local.php` n'est **pas** commité : il contient l'identité, les coordonnées éventuelles et les secrets/jetons de fournisseurs IA. Les coordonnées historiques, potentiellement périmées, n'ont pas été récupérées automatiquement. Les catalogues/profils versionnés ne contiennent pas d'adresses e-mail ni de clés d'API.
+
+Les heures de vol du site web continuent de provenir du fichier ODS existant et ne sont pas copiées dans ce catalogue.

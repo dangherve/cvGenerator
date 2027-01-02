@@ -1,0 +1,163 @@
+{
+  "id": "avionics",
+  "label": {
+    "fr": "Avionique",
+    "en": "Avionics"
+  },
+  "languages": {
+    "fr": {
+      "title": "Développeur avionique",
+      "summaryTitle": "PROFIL",
+      "summary": [
+        "Développeur logiciel en systèmes embarqués et informatique appliquée à l’avionique.",
+        "Formation d’ingénieur complétée par une maîtrise en génie informatique orientée vers les systèmes embarqués et l’aéronautique. Expérience solide en développement de systèmes embarqués et en intégration d’interfaces et instruments avioniques.",
+        "Plusieurs missions en tant que DevOps et administrateur systèmes, ainsi que des projets menés comme travailleur autonome.",
+        "Curieux, déterminé et doté d’un fort sens de l’initiative et de l’analyse, capable de s’adapter rapidement à de nouveaux environnements techniques et opérationnels.",
+        "Titulaire d’une licence de pilote privé française, d’une licence canadienne de pilote professionnel avion et hélicoptère, ainsi que d’une certification SATP pour opérations avancées et complexes."
+      ],
+      "sections": [
+        {
+          "id": "info",
+          "title": "COMPÉTENCES",
+          "type": "skills",
+          "items": [
+            "ProgAvio",
+            "AppliLocielAvio",
+            "HwAvio",
+            "StandardsAvio",
+            "AppliAvio",
+            "Regulation",
+            "AnnexeAvio"
+          ]
+        },
+        {
+          "id": "emploi_1",
+          "title": "EXPÉRIENCES PROFESSIONNELLES",
+          "type": "work",
+          "items": [
+            "Cae",
+            "Cel",
+            "Cmc",
+            "Thales",
+            "Opal",
+            "Omni",
+            "Nova",
+            "Dev",
+            "AdminSys",
+            "EntrepriseVelo"
+          ]
+        },
+        {
+          "id": "diplome_2",
+          "title": "DIPLÔMES",
+          "type": "work",
+          "items": [
+            "PolyAero",
+            "EistiEmb"
+          ]
+        },
+        {
+          "id": "langue_3",
+          "title": "COMPÉTENCES LINGUISTIQUES",
+          "type": "two_columns",
+          "items": [
+            "Fr",
+            "En",
+            "Jp",
+            "Es"
+          ]
+        },
+        {
+          "id": "loisir_4",
+          "title": "CENTRE D'INTÉRÊTS",
+          "type": "two_columns",
+          "items": [
+            "Equitation",
+            "aeronautics",
+            "BoardGame",
+            "voyages",
+            "parachute",
+            "plonge"
+          ]
+        }
+      ]
+    },
+    "en": {
+      "title": "Avionics Developer",
+      "summaryTitle": "PERSONNAL SUMMARY",
+      "summary": [
+        "Software developper in Embedded Systems and computer science specialized in Avionics.",
+        "Engineering degree complemented by a Master’s in Computer Engineering with a focus on embedded systems and aeronautics. Strong experience in embedded system development and integration of avionics interfaces and instruments.",
+        "Multiple assignments as a DevOps engineer and system administrator, as well as projects completed as an independent contractor.",
+        "Curious, determined, and endowed with a strong sense of initiative and analytical thinking, able to quickly adapt to new technical and operational environments.",
+        "Holder of a French private pilot license, a Canadian commercial airplane and helicopter pilot license, as well as SATP certification for advanced and complex operations."
+      ],
+      "sections": [
+        {
+          "id": "info",
+          "title": "SKILLS",
+          "type": "skills",
+          "items": [
+            "ProgAvio",
+            "AppliLocielAvio",
+            "HwAvio",
+            "StandardsAvio",
+            "AppliAvio",
+            "Regulation",
+            "AnnexeAvio"
+          ]
+        },
+        {
+          "id": "emploi_1",
+          "title": "WORK EXPERIENCE",
+          "type": "work",
+          "items": [
+            "Cae",
+            "Cel",
+            "Cmc",
+            "Thales",
+            "Opal",
+            "Omni",
+            "Nova",
+            "Dev",
+            "AdminSys",
+            "EntrepriseVelo"
+          ]
+        },
+        {
+          "id": "diplome_2",
+          "title": "EDUCATION",
+          "type": "work",
+          "items": [
+            "PolyAero",
+            "EistiEmb"
+          ]
+        },
+        {
+          "id": "langue_3",
+          "title": "LANGUAGES",
+          "type": "two_columns",
+          "items": [
+            "Fr",
+            "En",
+            "Jp",
+            "Es"
+          ]
+        },
+        {
+          "id": "loisir_4",
+          "title": "HOBBIES",
+          "type": "two_columns",
+          "items": [
+            "Equitation",
+            "aeronautics",
+            "BoardGame",
+            "voyages",
+            "parachute",
+            "plonge"
+          ]
+        }
+      ]
+    }
+  }
+}
