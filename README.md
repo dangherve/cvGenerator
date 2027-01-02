@@ -1,6 +1,6 @@
 # CV Builder — PHP + XeLaTeX (Web et CLI)
 
-Le générateur charge des catalogues privés PHP/LaTeX migrés vers JSON. Le dépôt contient uniquement des données fictives. Il conserve un **CV standard** ainsi que des profils spécialisés, avec une interface Web et une interface en ligne de commande qui utilisent **le même moteur PHP**.
+Le générateur charge les données historiques de CV migrées en JSON et **versionnées directement dans ce dépôt**, en français et en anglais. Il conserve un **CV standard** ainsi que des profils spécialisés, avec une interface Web et une interface en ligne de commande qui utilisent **le même moteur PHP**.
 
 ## Fonctionnalités
 
@@ -12,9 +12,11 @@ Le générateur charge des catalogues privés PHP/LaTeX migrés vers JSON. Le d�
 - Installation sur Apache, Nginx + PHP-FPM, hébergement mutualisé ou serveur PHP de développement. **Aucune règle de réécriture d'URL n'est nécessaire** ; l'application fonctionne aussi dans `/cv/`.
 - Aucune authentification applicative ; protection de l’accès à configurer sur le serveur Web.
 
-## Données personnelles (locales uniquement)
+## Source des données et configuration locale
 
-Le dépôt fonctionne immédiatement avec des exemples fictifs dans `data/catalog/example/` et `config/profiles/example/`. Pour utiliser tes CV existants, copie les deux catalogues JSON de ton installation privée dans `data/catalog/fr.json` et `data/catalog/en.json`, et les profils dans `config/profiles/*.json`. Copie `config/local.example.php` vers `config/local.php` puis configure ton identité et tes coordonnées. Tous ces fichiers locaux sont ignorés par Git. Si tu utilises la migration historique, les fichiers PHP privés d'origine restent à fournir localement dans `legacy/` ; ne les publie pas.
+Les fichiers **`data/catalog/fr.json`**, **`data/catalog/en.json`** et les six fichiers **`config/profiles/*.json`** contiennent les expériences, formations, compétences et projets originaux restaurés. Ils sont **suivis par Git**, et le portfolio lit ces mêmes catalogues pour afficher une version abrégée. Les sous-dossiers `example/` restent uniquement pour les tests et démonstrations, sans être utilisés quand les catalogues réels sont présents.
+
+Créer séparément `config/local.php` à partir de `config/local.example.php` pour renseigner l'identité et les coordonnées actuellement valides, ainsi que les clés des fournisseurs IA. **Ce fichier local reste ignoré par Git.** La migration ne recopiera pas automatiquement des coordonnées historiques susceptibles d'être obsolètes. Les fichiers PHP sources historiques de `legacy/` ne sont plus requis pour utiliser les JSON restaurés.
 
 ## Prérequis serveur
 
